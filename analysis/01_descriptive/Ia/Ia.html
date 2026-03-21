@@ -6,8 +6,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Research Team">
-<meta name="dcterms.date" content="2026-03-15">
+<meta name="author" content="Eric Guerci">
+<meta name="dcterms.date" content="2026-03-21">
 
 <title>Demographics – GTEMO — Analysis</title>
 <style>
@@ -212,7 +212,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">02 — GT Behaviour</span></a>
+ <span class="menu-text">02 — GT Behaviour (by game)</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -220,32 +220,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IIa/IIa.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IIa — Choice &amp; signal distributions</span></a>
+  <a href="../../../analysis/02_GTbehaviour/MP/MP.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">MP — Matching Pennies</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IIb/IIb.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IIb — Signal honesty &amp; consistency</span></a>
+  <a href="../../../analysis/02_GTbehaviour/PD/PD.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">PD — Prisoner’s Dilemma</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IIc/IIc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IIc — Belief accuracy &amp; bonus</span></a>
+  <a href="../../../analysis/02_GTbehaviour/BS/BS.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">BS — Battle of the Sexes</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IId/IId.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IId — Equilibria &amp; coordination</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IIe/IIe.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IIe — Decision time dynamics</span></a>
+  <a href="../../../analysis/02_GTbehaviour/SH/SH.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">SH — Stag Hunt</span></a>
   </div>
 </li>
       </ul>
@@ -292,14 +286,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Author</div>
     <div class="quarto-title-meta-contents">
-             <p>Research Team </p>
+             <p>Eric Guerci </p>
           </div>
   </div>
     
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">March 15, 2026</p>
+      <p class="date">March 21, 2026</p>
     </div>
   </div>
   
@@ -338,10 +332,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td><code>education_level</code></td>
 <td>Highest degree (Licence / Master / PhD / Autre)</td>
 </tr>
-<tr class="odd">
-<td><code>education_years</code></td>
-<td>Years of post-secondary education</td>
-</tr>
 </tbody>
 </table>
 </section>
@@ -351,7 +341,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(game_id, gender, role, age_midpoint, edu_level, education_years) <span class="sc">|&gt;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(game_id, gender, role, age_midpoint, edu_level) <span class="sc">|&gt;</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  skimr<span class="sc">::</span><span class="fu">skim</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
@@ -368,7 +358,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Number of columns</td>
-<td style="text-align: left;">6</td>
+<td style="text-align: left;">5</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">_______________________</td>
@@ -384,7 +374,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 <tr class="odd">
 <td style="text-align: left;">numeric</td>
-<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">________________________</td>
@@ -454,7 +444,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><strong>Variable type: numeric</strong></p>
 <table class="caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 19%">
+<col style="width: 17%">
 <col style="width: 12%">
 <col style="width: 17%">
 <col style="width: 7%">
@@ -495,19 +485,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td style="text-align: right;">30.5</td>
 <td style="text-align: left;">▆▇▁▂▁</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;">education_years</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: right;">0.94</td>
-<td style="text-align: right;">3.82</td>
-<td style="text-align: right;">1.11</td>
-<td style="text-align: right;">3.0</td>
-<td style="text-align: right;">3.0</td>
-<td style="text-align: right;">3.0</td>
-<td style="text-align: right;">5.0</td>
-<td style="text-align: right;">8.0</td>
-<td style="text-align: left;">▇▅▁▁▁</td>
-</tr>
 </tbody>
 </table>
 </div>
@@ -523,23 +500,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>tab_overall</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="oukdjbueak" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#oukdjbueak table {
+<div id="nhytgdkdhe" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#nhytgdkdhe table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#oukdjbueak thead, #oukdjbueak tbody, #oukdjbueak tfoot, #oukdjbueak tr, #oukdjbueak td, #oukdjbueak th {
+#nhytgdkdhe thead, #nhytgdkdhe tbody, #nhytgdkdhe tfoot, #nhytgdkdhe tr, #nhytgdkdhe td, #nhytgdkdhe th {
   border-style: none;
 }
 
-#oukdjbueak p {
+#nhytgdkdhe p {
   margin: 0;
   padding: 0;
 }
 
-#oukdjbueak .gt_table {
+#nhytgdkdhe .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -565,12 +542,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-left-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_caption {
+#nhytgdkdhe .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#oukdjbueak .gt_title {
+#nhytgdkdhe .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -582,7 +559,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-width: 0;
 }
 
-#oukdjbueak .gt_subtitle {
+#nhytgdkdhe .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -594,7 +571,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-width: 0;
 }
 
-#oukdjbueak .gt_heading {
+#nhytgdkdhe .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -606,13 +583,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_bottom_border {
+#nhytgdkdhe .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_col_headings {
+#nhytgdkdhe .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -627,7 +604,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_col_heading {
+#nhytgdkdhe .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -647,7 +624,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#oukdjbueak .gt_column_spanner_outer {
+#nhytgdkdhe .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -659,15 +636,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 4px;
 }
 
-#oukdjbueak .gt_column_spanner_outer:first-child {
+#nhytgdkdhe .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#oukdjbueak .gt_column_spanner_outer:last-child {
+#nhytgdkdhe .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#oukdjbueak .gt_column_spanner {
+#nhytgdkdhe .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -679,11 +656,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   width: 100%;
 }
 
-#oukdjbueak .gt_spanner_row {
+#nhytgdkdhe .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#oukdjbueak .gt_group_heading {
+#nhytgdkdhe .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -709,7 +686,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   text-align: left;
 }
 
-#oukdjbueak .gt_empty_group_heading {
+#nhytgdkdhe .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -724,15 +701,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: middle;
 }
 
-#oukdjbueak .gt_from_md > :first-child {
+#nhytgdkdhe .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#oukdjbueak .gt_from_md > :last-child {
+#nhytgdkdhe .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#oukdjbueak .gt_row {
+#nhytgdkdhe .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -751,7 +728,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#oukdjbueak .gt_stub {
+#nhytgdkdhe .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -764,7 +741,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#oukdjbueak .gt_stub_row_group {
+#nhytgdkdhe .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -778,15 +755,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: top;
 }
 
-#oukdjbueak .gt_row_group_first td {
+#nhytgdkdhe .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#oukdjbueak .gt_row_group_first th {
+#nhytgdkdhe .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#oukdjbueak .gt_summary_row {
+#nhytgdkdhe .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -796,16 +773,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#oukdjbueak .gt_first_summary_row {
+#nhytgdkdhe .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_first_summary_row.thick {
+#nhytgdkdhe .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#oukdjbueak .gt_last_summary_row {
+#nhytgdkdhe .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -815,7 +792,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_grand_summary_row {
+#nhytgdkdhe .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -825,7 +802,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#oukdjbueak .gt_first_grand_summary_row {
+#nhytgdkdhe .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -835,7 +812,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_last_grand_summary_row_top {
+#nhytgdkdhe .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -845,11 +822,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_striped {
+#nhytgdkdhe .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#oukdjbueak .gt_table_body {
+#nhytgdkdhe .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -858,7 +835,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_footnotes {
+#nhytgdkdhe .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -872,7 +849,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_footnote {
+#nhytgdkdhe .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -881,7 +858,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#oukdjbueak .gt_sourcenotes {
+#nhytgdkdhe .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -895,7 +872,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#oukdjbueak .gt_sourcenote {
+#nhytgdkdhe .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -903,72 +880,72 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#oukdjbueak .gt_left {
+#nhytgdkdhe .gt_left {
   text-align: left;
 }
 
-#oukdjbueak .gt_center {
+#nhytgdkdhe .gt_center {
   text-align: center;
 }
 
-#oukdjbueak .gt_right {
+#nhytgdkdhe .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#oukdjbueak .gt_font_normal {
+#nhytgdkdhe .gt_font_normal {
   font-weight: normal;
 }
 
-#oukdjbueak .gt_font_bold {
+#nhytgdkdhe .gt_font_bold {
   font-weight: bold;
 }
 
-#oukdjbueak .gt_font_italic {
+#nhytgdkdhe .gt_font_italic {
   font-style: italic;
 }
 
-#oukdjbueak .gt_super {
+#nhytgdkdhe .gt_super {
   font-size: 65%;
 }
 
-#oukdjbueak .gt_footnote_marks {
+#nhytgdkdhe .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#oukdjbueak .gt_asterisk {
+#nhytgdkdhe .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#oukdjbueak .gt_indent_1 {
+#nhytgdkdhe .gt_indent_1 {
   text-indent: 5px;
 }
 
-#oukdjbueak .gt_indent_2 {
+#nhytgdkdhe .gt_indent_2 {
   text-indent: 10px;
 }
 
-#oukdjbueak .gt_indent_3 {
+#nhytgdkdhe .gt_indent_3 {
   text-indent: 15px;
 }
 
-#oukdjbueak .gt_indent_4 {
+#nhytgdkdhe .gt_indent_4 {
   text-indent: 20px;
 }
 
-#oukdjbueak .gt_indent_5 {
+#nhytgdkdhe .gt_indent_5 {
   text-indent: 25px;
 }
 
-#oukdjbueak .katex-display {
+#nhytgdkdhe .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#oukdjbueak div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#nhytgdkdhe div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1089,36 +1066,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </td>
 <td class="gt_row gt_center" headers="stat_0">7 (5.7%)</td>
 </tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Education (years)</td>
-<td class="gt_row gt_center" headers="n">115</td>
-<td class="gt_row gt_center" headers="stat_0"><br>
-</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;3</td>
-<td class="gt_row gt_center" headers="n"><br>
-</td>
-<td class="gt_row gt_center" headers="stat_0">71 (62%)</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;5</td>
-<td class="gt_row gt_center" headers="n"><br>
-</td>
-<td class="gt_row gt_center" headers="stat_0">42 (37%)</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;8</td>
-<td class="gt_row gt_center" headers="n"><br>
-</td>
-<td class="gt_row gt_center" headers="stat_0">2 (1.7%)</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Unknown</td>
-<td class="gt_row gt_center" headers="n"><br>
-</td>
-<td class="gt_row gt_center" headers="stat_0">7</td>
-</tr>
 </tbody><tfoot>
 <tr class="gt_footnotes odd">
 <td colspan="3" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> n (%)</td>
@@ -1140,23 +1087,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>tab_balance</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="skijxqaqir" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#skijxqaqir table {
+<div id="jmewqkcgqk" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#jmewqkcgqk table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#skijxqaqir thead, #skijxqaqir tbody, #skijxqaqir tfoot, #skijxqaqir tr, #skijxqaqir td, #skijxqaqir th {
+#jmewqkcgqk thead, #jmewqkcgqk tbody, #jmewqkcgqk tfoot, #jmewqkcgqk tr, #jmewqkcgqk td, #jmewqkcgqk th {
   border-style: none;
 }
 
-#skijxqaqir p {
+#jmewqkcgqk p {
   margin: 0;
   padding: 0;
 }
 
-#skijxqaqir .gt_table {
+#jmewqkcgqk .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1182,12 +1129,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-left-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_caption {
+#jmewqkcgqk .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#skijxqaqir .gt_title {
+#jmewqkcgqk .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1199,7 +1146,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-width: 0;
 }
 
-#skijxqaqir .gt_subtitle {
+#jmewqkcgqk .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1211,7 +1158,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-width: 0;
 }
 
-#skijxqaqir .gt_heading {
+#jmewqkcgqk .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1223,13 +1170,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_bottom_border {
+#jmewqkcgqk .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_col_headings {
+#jmewqkcgqk .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1244,7 +1191,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_col_heading {
+#jmewqkcgqk .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1264,7 +1211,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#skijxqaqir .gt_column_spanner_outer {
+#jmewqkcgqk .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1276,15 +1223,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 4px;
 }
 
-#skijxqaqir .gt_column_spanner_outer:first-child {
+#jmewqkcgqk .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#skijxqaqir .gt_column_spanner_outer:last-child {
+#jmewqkcgqk .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#skijxqaqir .gt_column_spanner {
+#jmewqkcgqk .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1296,11 +1243,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   width: 100%;
 }
 
-#skijxqaqir .gt_spanner_row {
+#jmewqkcgqk .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#skijxqaqir .gt_group_heading {
+#jmewqkcgqk .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1326,7 +1273,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   text-align: left;
 }
 
-#skijxqaqir .gt_empty_group_heading {
+#jmewqkcgqk .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1341,15 +1288,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: middle;
 }
 
-#skijxqaqir .gt_from_md > :first-child {
+#jmewqkcgqk .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#skijxqaqir .gt_from_md > :last-child {
+#jmewqkcgqk .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#skijxqaqir .gt_row {
+#jmewqkcgqk .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1368,7 +1315,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#skijxqaqir .gt_stub {
+#jmewqkcgqk .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1381,7 +1328,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#skijxqaqir .gt_stub_row_group {
+#jmewqkcgqk .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1395,15 +1342,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: top;
 }
 
-#skijxqaqir .gt_row_group_first td {
+#jmewqkcgqk .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#skijxqaqir .gt_row_group_first th {
+#jmewqkcgqk .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#skijxqaqir .gt_summary_row {
+#jmewqkcgqk .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1413,16 +1360,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#skijxqaqir .gt_first_summary_row {
+#jmewqkcgqk .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_first_summary_row.thick {
+#jmewqkcgqk .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#skijxqaqir .gt_last_summary_row {
+#jmewqkcgqk .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1432,7 +1379,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_grand_summary_row {
+#jmewqkcgqk .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1442,7 +1389,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#skijxqaqir .gt_first_grand_summary_row {
+#jmewqkcgqk .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1452,7 +1399,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_last_grand_summary_row_top {
+#jmewqkcgqk .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1462,11 +1409,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_striped {
+#jmewqkcgqk .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#skijxqaqir .gt_table_body {
+#jmewqkcgqk .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1475,7 +1422,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_footnotes {
+#jmewqkcgqk .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1489,7 +1436,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_footnote {
+#jmewqkcgqk .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1498,7 +1445,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#skijxqaqir .gt_sourcenotes {
+#jmewqkcgqk .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1512,7 +1459,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#skijxqaqir .gt_sourcenote {
+#jmewqkcgqk .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1520,72 +1467,72 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#skijxqaqir .gt_left {
+#jmewqkcgqk .gt_left {
   text-align: left;
 }
 
-#skijxqaqir .gt_center {
+#jmewqkcgqk .gt_center {
   text-align: center;
 }
 
-#skijxqaqir .gt_right {
+#jmewqkcgqk .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#skijxqaqir .gt_font_normal {
+#jmewqkcgqk .gt_font_normal {
   font-weight: normal;
 }
 
-#skijxqaqir .gt_font_bold {
+#jmewqkcgqk .gt_font_bold {
   font-weight: bold;
 }
 
-#skijxqaqir .gt_font_italic {
+#jmewqkcgqk .gt_font_italic {
   font-style: italic;
 }
 
-#skijxqaqir .gt_super {
+#jmewqkcgqk .gt_super {
   font-size: 65%;
 }
 
-#skijxqaqir .gt_footnote_marks {
+#jmewqkcgqk .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#skijxqaqir .gt_asterisk {
+#jmewqkcgqk .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#skijxqaqir .gt_indent_1 {
+#jmewqkcgqk .gt_indent_1 {
   text-indent: 5px;
 }
 
-#skijxqaqir .gt_indent_2 {
+#jmewqkcgqk .gt_indent_2 {
   text-indent: 10px;
 }
 
-#skijxqaqir .gt_indent_3 {
+#jmewqkcgqk .gt_indent_3 {
   text-indent: 15px;
 }
 
-#skijxqaqir .gt_indent_4 {
+#jmewqkcgqk .gt_indent_4 {
   text-indent: 20px;
 }
 
-#skijxqaqir .gt_indent_5 {
+#jmewqkcgqk .gt_indent_5 {
   text-indent: 25px;
 }
 
-#skijxqaqir .katex-display {
+#jmewqkcgqk .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#skijxqaqir div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#jmewqkcgqk div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1818,57 +1765,6 @@ N = 32<span class="gt_footnote_marks" style="white-space:nowrap;font-style:itali
 <td class="gt_row gt_center" headers="stat_2">5 (17%)</td>
 <td class="gt_row gt_center" headers="stat_3">0 (0%)</td>
 <td class="gt_row gt_center" headers="stat_4">1 (3.1%)</td>
-<td class="gt_row gt_center" headers="p.value"><br>
-</td>
-<td class="gt_row gt_center" headers="add_stat_1"><br>
-</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Education (years)</td>
-<td class="gt_row gt_center" headers="stat_0"><br>
-</td>
-<td class="gt_row gt_center" headers="stat_1"><br>
-</td>
-<td class="gt_row gt_center" headers="stat_2"><br>
-</td>
-<td class="gt_row gt_center" headers="stat_3"><br>
-</td>
-<td class="gt_row gt_center" headers="stat_4"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value">0.261</td>
-<td class="gt_row gt_center" headers="add_stat_1">V = 0.183</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;3</td>
-<td class="gt_row gt_center" headers="stat_0">71 (62%)</td>
-<td class="gt_row gt_center" headers="stat_1">21 (68%)</td>
-<td class="gt_row gt_center" headers="stat_2">11 (44%)</td>
-<td class="gt_row gt_center" headers="stat_3">17 (61%)</td>
-<td class="gt_row gt_center" headers="stat_4">22 (71%)</td>
-<td class="gt_row gt_center" headers="p.value"><br>
-</td>
-<td class="gt_row gt_center" headers="add_stat_1"><br>
-</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;5</td>
-<td class="gt_row gt_center" headers="stat_0">42 (37%)</td>
-<td class="gt_row gt_center" headers="stat_1">9 (29%)</td>
-<td class="gt_row gt_center" headers="stat_2">14 (56%)</td>
-<td class="gt_row gt_center" headers="stat_3">11 (39%)</td>
-<td class="gt_row gt_center" headers="stat_4">8 (26%)</td>
-<td class="gt_row gt_center" headers="p.value"><br>
-</td>
-<td class="gt_row gt_center" headers="add_stat_1"><br>
-</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;8</td>
-<td class="gt_row gt_center" headers="stat_0">2 (1.7%)</td>
-<td class="gt_row gt_center" headers="stat_1">1 (3.2%)</td>
-<td class="gt_row gt_center" headers="stat_2">0 (0%)</td>
-<td class="gt_row gt_center" headers="stat_3">0 (0%)</td>
-<td class="gt_row gt_center" headers="stat_4">1 (3.2%)</td>
 <td class="gt_row gt_center" headers="p.value"><br>
 </td>
 <td class="gt_row gt_center" headers="add_stat_1"><br>
@@ -2445,7 +2341,7 @@ Figure&nbsp;2: Age distribution by game condition (violin + boxplot). Points ind
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Demographics"</span></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="an">subtitle:</span><span class="co"> "Descriptive Analyses · GTEMO Experiment"</span></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span><span class="co"> "Research Team"</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span><span class="co"> "Eric Guerci"</span></span>
 <span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> today</span></span>
 <span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
 <span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
@@ -2505,75 +2401,74 @@ Figure&nbsp;2: Age distribution by game condition (violin + boxplot). Points ind
 <span id="cb6-61"><a href="#cb6-61" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`SINFO_role`</span> <span class="pp">|</span> Experimental role (P1 = LEEN lab; P2 = CoCoLab) <span class="pp">|</span></span>
 <span id="cb6-62"><a href="#cb6-62" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`age_midpoint`</span> <span class="pp">|</span> Midpoint of reported age category <span class="pp">|</span></span>
 <span id="cb6-63"><a href="#cb6-63" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`education_level`</span> <span class="pp">|</span> Highest degree (Licence / Master / PhD / Autre) <span class="pp">|</span></span>
-<span id="cb6-64"><a href="#cb6-64" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`education_years`</span> <span class="pp">|</span> Years of post-secondary education <span class="pp">|</span></span>
-<span id="cb6-65"><a href="#cb6-65" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-66"><a href="#cb6-66" aria-hidden="true" tabindex="-1"></a><span class="fu">## Data overview</span></span>
-<span id="cb6-67"><a href="#cb6-67" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-70"><a href="#cb6-70" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb6-71"><a href="#cb6-71" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: data-overview</span></span>
-<span id="cb6-72"><a href="#cb6-72" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
-<span id="cb6-73"><a href="#cb6-73" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(game_id, gender, role, age_midpoint, edu_level, education_years) <span class="sc">|&gt;</span></span>
-<span id="cb6-74"><a href="#cb6-74" aria-hidden="true" tabindex="-1"></a>  skimr<span class="sc">::</span><span class="fu">skim</span>()</span>
-<span id="cb6-75"><a href="#cb6-75" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb6-76"><a href="#cb6-76" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-77"><a href="#cb6-77" aria-hidden="true" tabindex="-1"></a><span class="fu">## Descriptive statistics</span></span>
-<span id="cb6-78"><a href="#cb6-78" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-79"><a href="#cb6-79" aria-hidden="true" tabindex="-1"></a><span class="fu">### Full sample</span></span>
-<span id="cb6-80"><a href="#cb6-80" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-83"><a href="#cb6-83" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb6-84"><a href="#cb6-84" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-overall</span></span>
-<span id="cb6-85"><a href="#cb6-85" aria-hidden="true" tabindex="-1"></a>tab_overall</span>
-<span id="cb6-86"><a href="#cb6-86" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb6-87"><a href="#cb6-87" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-88"><a href="#cb6-88" aria-hidden="true" tabindex="-1"></a><span class="fu">### Balance by game condition</span></span>
-<span id="cb6-89"><a href="#cb6-89" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-90"><a href="#cb6-90" aria-hidden="true" tabindex="-1"></a>Categorical variables tested with **χ²** (Cramér's V); continuous with **Kruskal-Wallis** (η²).</span>
-<span id="cb6-91"><a href="#cb6-91" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-94"><a href="#cb6-94" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb6-95"><a href="#cb6-95" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-balance</span></span>
-<span id="cb6-96"><a href="#cb6-96" aria-hidden="true" tabindex="-1"></a>tab_balance</span>
-<span id="cb6-97"><a href="#cb6-97" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb6-98"><a href="#cb6-98" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-99"><a href="#cb6-99" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
-<span id="cb6-100"><a href="#cb6-100" aria-hidden="true" tabindex="-1"></a>A significant p-value indicates **imbalance** between game conditions for that variable. Imbalanced variables should be considered as covariates in subsequent inferential analyses.</span>
-<span id="cb6-101"><a href="#cb6-101" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb6-102"><a href="#cb6-102" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-103"><a href="#cb6-103" aria-hidden="true" tabindex="-1"></a><span class="fu">## Figures</span></span>
-<span id="cb6-104"><a href="#cb6-104" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-105"><a href="#cb6-105" aria-hidden="true" tabindex="-1"></a><span class="fu">### Gender and education</span></span>
-<span id="cb6-106"><a href="#cb6-106" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-109"><a href="#cb6-109" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb6-110"><a href="#cb6-110" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-composition</span></span>
-<span id="cb6-111"><a href="#cb6-111" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Sample composition by gender (left) and education level (right) for each game condition."</span></span>
-<span id="cb6-112"><a href="#cb6-112" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
-<span id="cb6-113"><a href="#cb6-113" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb6-114"><a href="#cb6-114" aria-hidden="true" tabindex="-1"></a>p_gender <span class="sc">+</span> p_edu <span class="sc">+</span> <span class="fu">plot_layout</span>(<span class="at">widths =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">1</span>))</span>
-<span id="cb6-115"><a href="#cb6-115" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb6-116"><a href="#cb6-116" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-117"><a href="#cb6-117" aria-hidden="true" tabindex="-1"></a><span class="fu">### Age distribution</span></span>
-<span id="cb6-118"><a href="#cb6-118" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-121"><a href="#cb6-121" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb6-122"><a href="#cb6-122" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-age</span></span>
-<span id="cb6-123"><a href="#cb6-123" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Age distribution by game condition (violin + boxplot). Points indicate individual observations."</span></span>
-<span id="cb6-124"><a href="#cb6-124" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 8</span></span>
-<span id="cb6-125"><a href="#cb6-125" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb6-126"><a href="#cb6-126" aria-hidden="true" tabindex="-1"></a>p_age</span>
-<span id="cb6-127"><a href="#cb6-127" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb6-128"><a href="#cb6-128" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-129"><a href="#cb6-129" aria-hidden="true" tabindex="-1"></a><span class="fu">## Preliminary interpretation</span></span>
-<span id="cb6-130"><a href="#cb6-130" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-133"><a href="#cb6-133" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb6-134"><a href="#cb6-134" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: balance-check</span></span>
-<span id="cb6-135"><a href="#cb6-135" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb6-136"><a href="#cb6-136" aria-hidden="true" tabindex="-1"></a>pvals <span class="ot">&lt;-</span> tab_balance<span class="sc">$</span>table_body <span class="sc">|&gt;</span></span>
-<span id="cb6-137"><a href="#cb6-137" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(p.value)) <span class="sc">|&gt;</span></span>
-<span id="cb6-138"><a href="#cb6-138" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(label, p.value) <span class="sc">|&gt;</span></span>
-<span id="cb6-139"><a href="#cb6-139" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(p.value <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span>
-<span id="cb6-140"><a href="#cb6-140" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb6-141"><a href="#cb6-141" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-142"><a href="#cb6-142" aria-hidden="true" tabindex="-1"></a>The sample comprises **`r nrow(df)` participants** distributed across 4 experimental conditions (BS = `r sum(df$game_id=="BS")`, MP = `r sum(df$game_id=="MP")`, PD = `r sum(df$game_id=="PD")`, SH = `r sum(df$game_id=="SH")`). Median age is **`r median(df$age_midpoint, na.rm=TRUE)` years**, consistent with a student/early-career academic sample.</span>
-<span id="cb6-143"><a href="#cb6-143" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-144"><a href="#cb6-144" aria-hidden="true" tabindex="-1"></a><span class="in">`r if(nrow(pvals) == 0) "No demographic variable shows a statistically significant imbalance across game conditions (p &gt; 0.05 for all tests), supporting the validity of between-condition comparisons." else paste0("The following variables show significant imbalance across conditions: **", paste(pvals$label, collapse = ", "), "**. These should be treated as covariates in subsequent inferential analyses.")`</span></span>
+<span id="cb6-64"><a href="#cb6-64" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-65"><a href="#cb6-65" aria-hidden="true" tabindex="-1"></a><span class="fu">## Data overview</span></span>
+<span id="cb6-66"><a href="#cb6-66" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-69"><a href="#cb6-69" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb6-70"><a href="#cb6-70" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: data-overview</span></span>
+<span id="cb6-71"><a href="#cb6-71" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
+<span id="cb6-72"><a href="#cb6-72" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(game_id, gender, role, age_midpoint, edu_level) <span class="sc">|&gt;</span></span>
+<span id="cb6-73"><a href="#cb6-73" aria-hidden="true" tabindex="-1"></a>  skimr<span class="sc">::</span><span class="fu">skim</span>()</span>
+<span id="cb6-74"><a href="#cb6-74" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb6-75"><a href="#cb6-75" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-76"><a href="#cb6-76" aria-hidden="true" tabindex="-1"></a><span class="fu">## Descriptive statistics</span></span>
+<span id="cb6-77"><a href="#cb6-77" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-78"><a href="#cb6-78" aria-hidden="true" tabindex="-1"></a><span class="fu">### Full sample</span></span>
+<span id="cb6-79"><a href="#cb6-79" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-82"><a href="#cb6-82" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb6-83"><a href="#cb6-83" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-overall</span></span>
+<span id="cb6-84"><a href="#cb6-84" aria-hidden="true" tabindex="-1"></a>tab_overall</span>
+<span id="cb6-85"><a href="#cb6-85" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb6-86"><a href="#cb6-86" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-87"><a href="#cb6-87" aria-hidden="true" tabindex="-1"></a><span class="fu">### Balance by game condition</span></span>
+<span id="cb6-88"><a href="#cb6-88" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-89"><a href="#cb6-89" aria-hidden="true" tabindex="-1"></a>Categorical variables tested with **χ²** (Cramér's V); continuous with **Kruskal-Wallis** (η²).</span>
+<span id="cb6-90"><a href="#cb6-90" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-93"><a href="#cb6-93" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb6-94"><a href="#cb6-94" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-balance</span></span>
+<span id="cb6-95"><a href="#cb6-95" aria-hidden="true" tabindex="-1"></a>tab_balance</span>
+<span id="cb6-96"><a href="#cb6-96" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb6-97"><a href="#cb6-97" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-98"><a href="#cb6-98" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
+<span id="cb6-99"><a href="#cb6-99" aria-hidden="true" tabindex="-1"></a>A significant p-value indicates **imbalance** between game conditions for that variable. Imbalanced variables should be considered as covariates in subsequent inferential analyses.</span>
+<span id="cb6-100"><a href="#cb6-100" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb6-101"><a href="#cb6-101" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-102"><a href="#cb6-102" aria-hidden="true" tabindex="-1"></a><span class="fu">## Figures</span></span>
+<span id="cb6-103"><a href="#cb6-103" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-104"><a href="#cb6-104" aria-hidden="true" tabindex="-1"></a><span class="fu">### Gender and education</span></span>
+<span id="cb6-105"><a href="#cb6-105" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-108"><a href="#cb6-108" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb6-109"><a href="#cb6-109" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-composition</span></span>
+<span id="cb6-110"><a href="#cb6-110" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Sample composition by gender (left) and education level (right) for each game condition."</span></span>
+<span id="cb6-111"><a href="#cb6-111" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
+<span id="cb6-112"><a href="#cb6-112" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
+<span id="cb6-113"><a href="#cb6-113" aria-hidden="true" tabindex="-1"></a>p_gender <span class="sc">+</span> p_edu <span class="sc">+</span> <span class="fu">plot_layout</span>(<span class="at">widths =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">1</span>))</span>
+<span id="cb6-114"><a href="#cb6-114" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb6-115"><a href="#cb6-115" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-116"><a href="#cb6-116" aria-hidden="true" tabindex="-1"></a><span class="fu">### Age distribution</span></span>
+<span id="cb6-117"><a href="#cb6-117" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-120"><a href="#cb6-120" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb6-121"><a href="#cb6-121" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-age</span></span>
+<span id="cb6-122"><a href="#cb6-122" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Age distribution by game condition (violin + boxplot). Points indicate individual observations."</span></span>
+<span id="cb6-123"><a href="#cb6-123" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 8</span></span>
+<span id="cb6-124"><a href="#cb6-124" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
+<span id="cb6-125"><a href="#cb6-125" aria-hidden="true" tabindex="-1"></a>p_age</span>
+<span id="cb6-126"><a href="#cb6-126" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb6-127"><a href="#cb6-127" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-128"><a href="#cb6-128" aria-hidden="true" tabindex="-1"></a><span class="fu">## Preliminary interpretation</span></span>
+<span id="cb6-129"><a href="#cb6-129" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-132"><a href="#cb6-132" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb6-133"><a href="#cb6-133" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: balance-check</span></span>
+<span id="cb6-134"><a href="#cb6-134" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
+<span id="cb6-135"><a href="#cb6-135" aria-hidden="true" tabindex="-1"></a>pvals <span class="ot">&lt;-</span> tab_balance<span class="sc">$</span>table_body <span class="sc">|&gt;</span></span>
+<span id="cb6-136"><a href="#cb6-136" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(p.value)) <span class="sc">|&gt;</span></span>
+<span id="cb6-137"><a href="#cb6-137" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(label, p.value) <span class="sc">|&gt;</span></span>
+<span id="cb6-138"><a href="#cb6-138" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(p.value <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span>
+<span id="cb6-139"><a href="#cb6-139" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb6-140"><a href="#cb6-140" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-141"><a href="#cb6-141" aria-hidden="true" tabindex="-1"></a>The sample comprises **`r nrow(df)` participants** distributed across 4 experimental conditions (BS = `r sum(df$game_id=="BS")`, MP = `r sum(df$game_id=="MP")`, PD = `r sum(df$game_id=="PD")`, SH = `r sum(df$game_id=="SH")`). Median age is **`r median(df$age_midpoint, na.rm=TRUE)` years**, consistent with a student/early-career academic sample.</span>
+<span id="cb6-142"><a href="#cb6-142" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-143"><a href="#cb6-143" aria-hidden="true" tabindex="-1"></a><span class="in">`r if(nrow(pvals) == 0) "No demographic variable shows a statistically significant imbalance across game conditions (p &gt; 0.05 for all tests), supporting the validity of between-condition comparisons." else paste0("The following variables show significant imbalance across conditions: **", paste(pvals$label, collapse = ", "), "**. These should be treated as covariates in subsequent inferential analyses.")`</span></span>
 </code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
@@ -2583,7 +2478,7 @@ Figure&nbsp;2: Age distribution by game condition (violin + boxplot). Points ind
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Research Team · GTEMO Experiment</p>
+<p>GTEMO Experiment</p>
 <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/EricGueric/gtemo_research/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
       &nbsp;

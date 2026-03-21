@@ -6,8 +6,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Research Team">
-<meta name="dcterms.date" content="2026-03-15">
+<meta name="author" content="Eric Guerci">
+<meta name="dcterms.date" content="2026-03-21">
 
 <title>MASC (ToM) – GTEMO — Analysis</title>
 <style>
@@ -212,7 +212,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">02 — GT Behaviour</span></a>
+ <span class="menu-text">02 — GT Behaviour (by game)</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -220,32 +220,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IIa/IIa.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IIa — Choice &amp; signal distributions</span></a>
+  <a href="../../../analysis/02_GTbehaviour/MP/MP.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">MP — Matching Pennies</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IIb/IIb.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IIb — Signal honesty &amp; consistency</span></a>
+  <a href="../../../analysis/02_GTbehaviour/PD/PD.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">PD — Prisoner’s Dilemma</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IIc/IIc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IIc — Belief accuracy &amp; bonus</span></a>
+  <a href="../../../analysis/02_GTbehaviour/BS/BS.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">BS — Battle of the Sexes</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IId/IId.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IId — Equilibria &amp; coordination</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../analysis/02_behavior/IIe/IIe.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IIe — Decision time dynamics</span></a>
+  <a href="../../../analysis/02_GTbehaviour/SH/SH.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">SH — Stag Hunt</span></a>
   </div>
 </li>
       </ul>
@@ -278,9 +272,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </ul></li>
   <li><a href="#conditioning-on-gender-and-role" id="toc-conditioning-on-gender-and-role" class="nav-link" data-scroll-target="#conditioning-on-gender-and-role"><span class="header-section-number">6</span> Conditioning on gender and role</a>
   <ul class="collapse">
-  <li><a href="#masc-by-gender" id="toc-masc-by-gender" class="nav-link" data-scroll-target="#masc-by-gender"><span class="header-section-number">6.1</span> MASC by gender</a></li>
-  <li><a href="#masc-by-role" id="toc-masc-by-role" class="nav-link" data-scroll-target="#masc-by-role"><span class="header-section-number">6.2</span> MASC by role</a></li>
-  <li><a href="#ols-with-demographic-controls" id="toc-ols-with-demographic-controls" class="nav-link" data-scroll-target="#ols-with-demographic-controls"><span class="header-section-number">6.3</span> OLS with demographic controls</a></li>
+  <li><a href="#masc-by-gender-and-role-pooled" id="toc-masc-by-gender-and-role-pooled" class="nav-link" data-scroll-target="#masc-by-gender-and-role-pooled"><span class="header-section-number">6.1</span> MASC by gender and role (pooled)</a></li>
+  <li><a href="#ols-with-demographic-controls" id="toc-ols-with-demographic-controls" class="nav-link" data-scroll-target="#ols-with-demographic-controls"><span class="header-section-number">6.2</span> OLS with demographic controls</a></li>
   </ul></li>
   <li><a href="#response-times" id="toc-response-times" class="nav-link" data-scroll-target="#response-times"><span class="header-section-number">7</span> Response times</a>
   <ul class="collapse">
@@ -307,14 +300,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Author</div>
     <div class="quarto-title-meta-contents">
-             <p>Research Team </p>
+             <p>Eric Guerci </p>
           </div>
   </div>
     
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">March 15, 2026</p>
+      <p class="date">March 21, 2026</p>
     </div>
   </div>
   
@@ -348,27 +341,27 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td><code>MASC_ToM_score</code></td>
 <td>Total correct ToM responses</td>
-<td>0 – 40</td>
+<td>0 – 45</td>
 </tr>
 <tr class="even">
 <td><code>MASC_dimToM_score</code></td>
 <td><em>Diminishing</em> errors — under-mentalising</td>
-<td>0 – 36</td>
+<td>0 – 45</td>
 </tr>
 <tr class="odd">
 <td><code>MASC_excToM_score</code></td>
 <td><em>Exceeding</em> errors — over-mentalising</td>
-<td>0 – 36</td>
+<td>0 – 45</td>
 </tr>
 <tr class="even">
 <td><code>MASC_noToM_score</code></td>
 <td><em>No ToM</em> errors — no mental-state attribution</td>
-<td>0 – 36</td>
+<td>0 – 45</td>
 </tr>
 <tr class="odd">
 <td><code>MASC_attention_score</code></td>
 <td>Correct attention-check items (control)</td>
-<td>0 – 15</td>
+<td>0 – 6</td>
 </tr>
 </tbody>
 </table>
@@ -595,23 +588,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>tab_masc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="ynygmijrwh" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#ynygmijrwh table {
+<div id="nmkhjorgwm" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#nmkhjorgwm table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#ynygmijrwh thead, #ynygmijrwh tbody, #ynygmijrwh tfoot, #ynygmijrwh tr, #ynygmijrwh td, #ynygmijrwh th {
+#nmkhjorgwm thead, #nmkhjorgwm tbody, #nmkhjorgwm tfoot, #nmkhjorgwm tr, #nmkhjorgwm td, #nmkhjorgwm th {
   border-style: none;
 }
 
-#ynygmijrwh p {
+#nmkhjorgwm p {
   margin: 0;
   padding: 0;
 }
 
-#ynygmijrwh .gt_table {
+#nmkhjorgwm .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -637,12 +630,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-left-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_caption {
+#nmkhjorgwm .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#ynygmijrwh .gt_title {
+#nmkhjorgwm .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -654,7 +647,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-width: 0;
 }
 
-#ynygmijrwh .gt_subtitle {
+#nmkhjorgwm .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -666,7 +659,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-width: 0;
 }
 
-#ynygmijrwh .gt_heading {
+#nmkhjorgwm .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -678,13 +671,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_bottom_border {
+#nmkhjorgwm .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_col_headings {
+#nmkhjorgwm .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -699,7 +692,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_col_heading {
+#nmkhjorgwm .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -719,7 +712,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#ynygmijrwh .gt_column_spanner_outer {
+#nmkhjorgwm .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -731,15 +724,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 4px;
 }
 
-#ynygmijrwh .gt_column_spanner_outer:first-child {
+#nmkhjorgwm .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#ynygmijrwh .gt_column_spanner_outer:last-child {
+#nmkhjorgwm .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#ynygmijrwh .gt_column_spanner {
+#nmkhjorgwm .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -751,11 +744,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   width: 100%;
 }
 
-#ynygmijrwh .gt_spanner_row {
+#nmkhjorgwm .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#ynygmijrwh .gt_group_heading {
+#nmkhjorgwm .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -781,7 +774,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   text-align: left;
 }
 
-#ynygmijrwh .gt_empty_group_heading {
+#nmkhjorgwm .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -796,15 +789,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: middle;
 }
 
-#ynygmijrwh .gt_from_md > :first-child {
+#nmkhjorgwm .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#ynygmijrwh .gt_from_md > :last-child {
+#nmkhjorgwm .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#ynygmijrwh .gt_row {
+#nmkhjorgwm .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -823,7 +816,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#ynygmijrwh .gt_stub {
+#nmkhjorgwm .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -836,7 +829,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#ynygmijrwh .gt_stub_row_group {
+#nmkhjorgwm .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -850,15 +843,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: top;
 }
 
-#ynygmijrwh .gt_row_group_first td {
+#nmkhjorgwm .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#ynygmijrwh .gt_row_group_first th {
+#nmkhjorgwm .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#ynygmijrwh .gt_summary_row {
+#nmkhjorgwm .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -868,16 +861,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#ynygmijrwh .gt_first_summary_row {
+#nmkhjorgwm .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_first_summary_row.thick {
+#nmkhjorgwm .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#ynygmijrwh .gt_last_summary_row {
+#nmkhjorgwm .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -887,7 +880,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_grand_summary_row {
+#nmkhjorgwm .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -897,7 +890,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#ynygmijrwh .gt_first_grand_summary_row {
+#nmkhjorgwm .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -907,7 +900,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_last_grand_summary_row_top {
+#nmkhjorgwm .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -917,11 +910,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_striped {
+#nmkhjorgwm .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#ynygmijrwh .gt_table_body {
+#nmkhjorgwm .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -930,7 +923,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_footnotes {
+#nmkhjorgwm .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -944,7 +937,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_footnote {
+#nmkhjorgwm .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -953,7 +946,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#ynygmijrwh .gt_sourcenotes {
+#nmkhjorgwm .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -967,7 +960,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#ynygmijrwh .gt_sourcenote {
+#nmkhjorgwm .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -975,72 +968,72 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#ynygmijrwh .gt_left {
+#nmkhjorgwm .gt_left {
   text-align: left;
 }
 
-#ynygmijrwh .gt_center {
+#nmkhjorgwm .gt_center {
   text-align: center;
 }
 
-#ynygmijrwh .gt_right {
+#nmkhjorgwm .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#ynygmijrwh .gt_font_normal {
+#nmkhjorgwm .gt_font_normal {
   font-weight: normal;
 }
 
-#ynygmijrwh .gt_font_bold {
+#nmkhjorgwm .gt_font_bold {
   font-weight: bold;
 }
 
-#ynygmijrwh .gt_font_italic {
+#nmkhjorgwm .gt_font_italic {
   font-style: italic;
 }
 
-#ynygmijrwh .gt_super {
+#nmkhjorgwm .gt_super {
   font-size: 65%;
 }
 
-#ynygmijrwh .gt_footnote_marks {
+#nmkhjorgwm .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#ynygmijrwh .gt_asterisk {
+#nmkhjorgwm .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#ynygmijrwh .gt_indent_1 {
+#nmkhjorgwm .gt_indent_1 {
   text-indent: 5px;
 }
 
-#ynygmijrwh .gt_indent_2 {
+#nmkhjorgwm .gt_indent_2 {
   text-indent: 10px;
 }
 
-#ynygmijrwh .gt_indent_3 {
+#nmkhjorgwm .gt_indent_3 {
   text-indent: 15px;
 }
 
-#ynygmijrwh .gt_indent_4 {
+#nmkhjorgwm .gt_indent_4 {
   text-indent: 20px;
 }
 
-#ynygmijrwh .gt_indent_5 {
+#nmkhjorgwm .gt_indent_5 {
   text-indent: 25px;
 }
 
-#ynygmijrwh .katex-display {
+#nmkhjorgwm .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#ynygmijrwh div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#nmkhjorgwm div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1075,7 +1068,7 @@ N = 32<span class="gt_footnote_marks" style="white-space:nowrap;font-style:itali
 </thead>
 <tbody class="gt_table_body">
 <tr class="odd">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Correct ToM (0–40)</td>
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">Correct ToM (0–45)</td>
 <td class="gt_row gt_center" headers="stat_0">32.000 (30.000, 34.000)</td>
 <td class="gt_row gt_center" headers="stat_1">31.500 (29.500, 34.500)</td>
 <td class="gt_row gt_center" headers="stat_2">31.000 (29.000, 34.000)</td>
@@ -1116,7 +1109,7 @@ N = 32<span class="gt_footnote_marks" style="white-space:nowrap;font-style:itali
 </td>
 <td class="gt_row gt_center" headers="stat_4"><br>
 </td>
-<td class="gt_row gt_center" headers="p.value">0.342</td>
+<td class="gt_row gt_center" headers="p.value">0.337</td>
 <td class="gt_row gt_center" headers="add_stat_1"><br>
 </td>
 </tr>
@@ -1216,7 +1209,7 @@ N = 32<span class="gt_footnote_marks" style="white-space:nowrap;font-style:itali
 </td>
 <td class="gt_row gt_center" headers="stat_4"><br>
 </td>
-<td class="gt_row gt_center" headers="p.value">0.915</td>
+<td class="gt_row gt_center" headers="p.value">0.921</td>
 <td class="gt_row gt_center" headers="add_stat_1"><br>
 </td>
 </tr>
@@ -1366,23 +1359,23 @@ Note
 <span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_header</span>(<span class="at">title =</span> <span class="st">"Affective vs Cognitive ToM: sample-level summary (median, IQR)"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="rwuwmvjilp" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#rwuwmvjilp table {
+<div id="knjsotmghj" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#knjsotmghj table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#rwuwmvjilp thead, #rwuwmvjilp tbody, #rwuwmvjilp tfoot, #rwuwmvjilp tr, #rwuwmvjilp td, #rwuwmvjilp th {
+#knjsotmghj thead, #knjsotmghj tbody, #knjsotmghj tfoot, #knjsotmghj tr, #knjsotmghj td, #knjsotmghj th {
   border-style: none;
 }
 
-#rwuwmvjilp p {
+#knjsotmghj p {
   margin: 0;
   padding: 0;
 }
 
-#rwuwmvjilp .gt_table {
+#knjsotmghj .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1408,12 +1401,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_caption {
+#knjsotmghj .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#rwuwmvjilp .gt_title {
+#knjsotmghj .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1425,7 +1418,7 @@ Note
   border-bottom-width: 0;
 }
 
-#rwuwmvjilp .gt_subtitle {
+#knjsotmghj .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1437,7 +1430,7 @@ Note
   border-top-width: 0;
 }
 
-#rwuwmvjilp .gt_heading {
+#knjsotmghj .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1449,13 +1442,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_bottom_border {
+#knjsotmghj .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_col_headings {
+#knjsotmghj .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1470,7 +1463,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_col_heading {
+#knjsotmghj .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1490,7 +1483,7 @@ Note
   overflow-x: hidden;
 }
 
-#rwuwmvjilp .gt_column_spanner_outer {
+#knjsotmghj .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1502,15 +1495,15 @@ Note
   padding-right: 4px;
 }
 
-#rwuwmvjilp .gt_column_spanner_outer:first-child {
+#knjsotmghj .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#rwuwmvjilp .gt_column_spanner_outer:last-child {
+#knjsotmghj .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#rwuwmvjilp .gt_column_spanner {
+#knjsotmghj .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1522,11 +1515,11 @@ Note
   width: 100%;
 }
 
-#rwuwmvjilp .gt_spanner_row {
+#knjsotmghj .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#rwuwmvjilp .gt_group_heading {
+#knjsotmghj .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1552,7 +1545,7 @@ Note
   text-align: left;
 }
 
-#rwuwmvjilp .gt_empty_group_heading {
+#knjsotmghj .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1567,15 +1560,15 @@ Note
   vertical-align: middle;
 }
 
-#rwuwmvjilp .gt_from_md > :first-child {
+#knjsotmghj .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#rwuwmvjilp .gt_from_md > :last-child {
+#knjsotmghj .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#rwuwmvjilp .gt_row {
+#knjsotmghj .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1594,7 +1587,7 @@ Note
   overflow-x: hidden;
 }
 
-#rwuwmvjilp .gt_stub {
+#knjsotmghj .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1607,7 +1600,7 @@ Note
   padding-right: 5px;
 }
 
-#rwuwmvjilp .gt_stub_row_group {
+#knjsotmghj .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1621,15 +1614,15 @@ Note
   vertical-align: top;
 }
 
-#rwuwmvjilp .gt_row_group_first td {
+#knjsotmghj .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#rwuwmvjilp .gt_row_group_first th {
+#knjsotmghj .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#rwuwmvjilp .gt_summary_row {
+#knjsotmghj .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1639,16 +1632,16 @@ Note
   padding-right: 5px;
 }
 
-#rwuwmvjilp .gt_first_summary_row {
+#knjsotmghj .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_first_summary_row.thick {
+#knjsotmghj .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#rwuwmvjilp .gt_last_summary_row {
+#knjsotmghj .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1658,7 +1651,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_grand_summary_row {
+#knjsotmghj .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1668,7 +1661,7 @@ Note
   padding-right: 5px;
 }
 
-#rwuwmvjilp .gt_first_grand_summary_row {
+#knjsotmghj .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1678,7 +1671,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_last_grand_summary_row_top {
+#knjsotmghj .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1688,11 +1681,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_striped {
+#knjsotmghj .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#rwuwmvjilp .gt_table_body {
+#knjsotmghj .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1701,7 +1694,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_footnotes {
+#knjsotmghj .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1715,7 +1708,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_footnote {
+#knjsotmghj .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1724,7 +1717,7 @@ Note
   padding-right: 5px;
 }
 
-#rwuwmvjilp .gt_sourcenotes {
+#knjsotmghj .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1738,7 +1731,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#rwuwmvjilp .gt_sourcenote {
+#knjsotmghj .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1746,72 +1739,72 @@ Note
   padding-right: 5px;
 }
 
-#rwuwmvjilp .gt_left {
+#knjsotmghj .gt_left {
   text-align: left;
 }
 
-#rwuwmvjilp .gt_center {
+#knjsotmghj .gt_center {
   text-align: center;
 }
 
-#rwuwmvjilp .gt_right {
+#knjsotmghj .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#rwuwmvjilp .gt_font_normal {
+#knjsotmghj .gt_font_normal {
   font-weight: normal;
 }
 
-#rwuwmvjilp .gt_font_bold {
+#knjsotmghj .gt_font_bold {
   font-weight: bold;
 }
 
-#rwuwmvjilp .gt_font_italic {
+#knjsotmghj .gt_font_italic {
   font-style: italic;
 }
 
-#rwuwmvjilp .gt_super {
+#knjsotmghj .gt_super {
   font-size: 65%;
 }
 
-#rwuwmvjilp .gt_footnote_marks {
+#knjsotmghj .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#rwuwmvjilp .gt_asterisk {
+#knjsotmghj .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#rwuwmvjilp .gt_indent_1 {
+#knjsotmghj .gt_indent_1 {
   text-indent: 5px;
 }
 
-#rwuwmvjilp .gt_indent_2 {
+#knjsotmghj .gt_indent_2 {
   text-indent: 10px;
 }
 
-#rwuwmvjilp .gt_indent_3 {
+#knjsotmghj .gt_indent_3 {
   text-indent: 15px;
 }
 
-#rwuwmvjilp .gt_indent_4 {
+#knjsotmghj .gt_indent_4 {
   text-indent: 20px;
 }
 
-#rwuwmvjilp .gt_indent_5 {
+#knjsotmghj .gt_indent_5 {
   text-indent: 25px;
 }
 
-#rwuwmvjilp .katex-display {
+#knjsotmghj .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#rwuwmvjilp div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#knjsotmghj div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1874,23 +1867,23 @@ Note
 <span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>            <span class="at">locations =</span> <span class="fu">cells_column_labels</span>())</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="nidbuyddue" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#nidbuyddue table {
+<div id="albcrrcjwo" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#albcrrcjwo table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#nidbuyddue thead, #nidbuyddue tbody, #nidbuyddue tfoot, #nidbuyddue tr, #nidbuyddue td, #nidbuyddue th {
+#albcrrcjwo thead, #albcrrcjwo tbody, #albcrrcjwo tfoot, #albcrrcjwo tr, #albcrrcjwo td, #albcrrcjwo th {
   border-style: none;
 }
 
-#nidbuyddue p {
+#albcrrcjwo p {
   margin: 0;
   padding: 0;
 }
 
-#nidbuyddue .gt_table {
+#albcrrcjwo .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1916,12 +1909,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_caption {
+#albcrrcjwo .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#nidbuyddue .gt_title {
+#albcrrcjwo .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1933,7 +1926,7 @@ Note
   border-bottom-width: 0;
 }
 
-#nidbuyddue .gt_subtitle {
+#albcrrcjwo .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1945,7 +1938,7 @@ Note
   border-top-width: 0;
 }
 
-#nidbuyddue .gt_heading {
+#albcrrcjwo .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1957,13 +1950,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_bottom_border {
+#albcrrcjwo .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_col_headings {
+#albcrrcjwo .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1978,7 +1971,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_col_heading {
+#albcrrcjwo .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1998,7 +1991,7 @@ Note
   overflow-x: hidden;
 }
 
-#nidbuyddue .gt_column_spanner_outer {
+#albcrrcjwo .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2010,15 +2003,15 @@ Note
   padding-right: 4px;
 }
 
-#nidbuyddue .gt_column_spanner_outer:first-child {
+#albcrrcjwo .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#nidbuyddue .gt_column_spanner_outer:last-child {
+#albcrrcjwo .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#nidbuyddue .gt_column_spanner {
+#albcrrcjwo .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2030,11 +2023,11 @@ Note
   width: 100%;
 }
 
-#nidbuyddue .gt_spanner_row {
+#albcrrcjwo .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#nidbuyddue .gt_group_heading {
+#albcrrcjwo .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2060,7 +2053,7 @@ Note
   text-align: left;
 }
 
-#nidbuyddue .gt_empty_group_heading {
+#albcrrcjwo .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2075,15 +2068,15 @@ Note
   vertical-align: middle;
 }
 
-#nidbuyddue .gt_from_md > :first-child {
+#albcrrcjwo .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#nidbuyddue .gt_from_md > :last-child {
+#albcrrcjwo .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#nidbuyddue .gt_row {
+#albcrrcjwo .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2102,7 +2095,7 @@ Note
   overflow-x: hidden;
 }
 
-#nidbuyddue .gt_stub {
+#albcrrcjwo .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2115,7 +2108,7 @@ Note
   padding-right: 5px;
 }
 
-#nidbuyddue .gt_stub_row_group {
+#albcrrcjwo .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2129,15 +2122,15 @@ Note
   vertical-align: top;
 }
 
-#nidbuyddue .gt_row_group_first td {
+#albcrrcjwo .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#nidbuyddue .gt_row_group_first th {
+#albcrrcjwo .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#nidbuyddue .gt_summary_row {
+#albcrrcjwo .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2147,16 +2140,16 @@ Note
   padding-right: 5px;
 }
 
-#nidbuyddue .gt_first_summary_row {
+#albcrrcjwo .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_first_summary_row.thick {
+#albcrrcjwo .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#nidbuyddue .gt_last_summary_row {
+#albcrrcjwo .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2166,7 +2159,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_grand_summary_row {
+#albcrrcjwo .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2176,7 +2169,7 @@ Note
   padding-right: 5px;
 }
 
-#nidbuyddue .gt_first_grand_summary_row {
+#albcrrcjwo .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2186,7 +2179,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_last_grand_summary_row_top {
+#albcrrcjwo .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2196,11 +2189,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_striped {
+#albcrrcjwo .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#nidbuyddue .gt_table_body {
+#albcrrcjwo .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2209,7 +2202,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_footnotes {
+#albcrrcjwo .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2223,7 +2216,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_footnote {
+#albcrrcjwo .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2232,7 +2225,7 @@ Note
   padding-right: 5px;
 }
 
-#nidbuyddue .gt_sourcenotes {
+#albcrrcjwo .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2246,7 +2239,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#nidbuyddue .gt_sourcenote {
+#albcrrcjwo .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2254,72 +2247,72 @@ Note
   padding-right: 5px;
 }
 
-#nidbuyddue .gt_left {
+#albcrrcjwo .gt_left {
   text-align: left;
 }
 
-#nidbuyddue .gt_center {
+#albcrrcjwo .gt_center {
   text-align: center;
 }
 
-#nidbuyddue .gt_right {
+#albcrrcjwo .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#nidbuyddue .gt_font_normal {
+#albcrrcjwo .gt_font_normal {
   font-weight: normal;
 }
 
-#nidbuyddue .gt_font_bold {
+#albcrrcjwo .gt_font_bold {
   font-weight: bold;
 }
 
-#nidbuyddue .gt_font_italic {
+#albcrrcjwo .gt_font_italic {
   font-style: italic;
 }
 
-#nidbuyddue .gt_super {
+#albcrrcjwo .gt_super {
   font-size: 65%;
 }
 
-#nidbuyddue .gt_footnote_marks {
+#albcrrcjwo .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#nidbuyddue .gt_asterisk {
+#albcrrcjwo .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#nidbuyddue .gt_indent_1 {
+#albcrrcjwo .gt_indent_1 {
   text-indent: 5px;
 }
 
-#nidbuyddue .gt_indent_2 {
+#albcrrcjwo .gt_indent_2 {
   text-indent: 10px;
 }
 
-#nidbuyddue .gt_indent_3 {
+#albcrrcjwo .gt_indent_3 {
   text-indent: 15px;
 }
 
-#nidbuyddue .gt_indent_4 {
+#albcrrcjwo .gt_indent_4 {
   text-indent: 20px;
 }
 
-#nidbuyddue .gt_indent_5 {
+#albcrrcjwo .gt_indent_5 {
   text-indent: 25px;
 }
 
-#nidbuyddue .katex-display {
+#albcrrcjwo .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#nidbuyddue div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#albcrrcjwo div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2411,7 +2404,7 @@ Figure&nbsp;1: Average proportion of the 4 MASC response types per experimental 
 <img src="Ib_MASC_files/figure-html/fig-violin-tom-1.png" class="img-fluid figure-img" width="1500">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-violin-tom-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: Distribution of total correct ToM score (0–40) by experimental condition.
+Figure&nbsp;2: Distribution of total correct ToM score (0–45) by experimental condition.
 </figcaption>
 </figure>
 </div>
@@ -2453,7 +2446,7 @@ Figure&nbsp;3: Within-variable standardised means (z-scores) across games — co
 <img src="Ib_MASC_files/figure-html/fig-aff-cog-1.png" class="img-fluid figure-img" width="1950">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-aff-cog-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;4: Distributions of affective and cognitive ToM accuracy by experimental condition. Accuracy displayed as proportion (0–1).
+Figure&nbsp;4: Distributions of affective and cognitive ToM accuracy by experimental condition. Accuracy displayed as proportion (0–1). Subtitles report Kruskal-Wallis tests (η²) across the 4 game conditions separately for each ToM dimension.
 </figcaption>
 </figure>
 </div>
@@ -2532,109 +2525,52 @@ Note
 <p>Distributions stratified by gender and role, followed by OLS models with game, gender, and role entered simultaneously. Reference category: game = BS, gender = Male, role = P1 (LEEN).</p>
 </div>
 </div>
-<section id="masc-by-gender" class="level3" data-number="6.1">
-<h3 data-number="6.1" class="anchored" data-anchor-id="masc-by-gender"><span class="header-section-number">6.1</span> MASC by gender</h3>
+<section id="masc-by-gender-and-role-pooled" class="level3" data-number="6.1">
+<h3 data-number="6.1" class="anchored" data-anchor-id="masc-by-gender-and-role-pooled"><span class="header-section-number">6.1</span> MASC by gender and role (pooled)</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>p_masc_gender</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>p_masc_cond_pooled</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="fig-masc-gender" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-masc-cond-pooled" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-masc-gender-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Ib_MASC_files/figure-html/fig-masc-gender-1.png" class="img-fluid figure-img" width="1950">
+<div aria-describedby="fig-masc-cond-pooled-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Ib_MASC_files/figure-html/fig-masc-cond-pooled-1.png" class="img-fluid figure-img" width="1500">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-masc-gender-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;7: MASC overall ToM score by gender within each game condition. Violin + box plot.
-</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="cell">
-<details class="code-fold">
-<summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>p_masc_dim_gender</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-<div class="cell-output-display">
-<div id="fig-masc-dim-gender" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-masc-dim-gender-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Ib_MASC_files/figure-html/fig-masc-dim-gender-1.png" class="img-fluid figure-img" width="1950">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-masc-dim-gender-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;8: MASC affective and cognitive ToM accuracy by gender, faceted by game (columns) and dimension (rows).
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-masc-cond-pooled-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (right), pooled across game conditions. Mann-Whitney U test with rank-biserial r effect size.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
 </section>
-<section id="masc-by-role" class="level3" data-number="6.2">
-<h3 data-number="6.2" class="anchored" data-anchor-id="masc-by-role"><span class="header-section-number">6.2</span> MASC by role</h3>
+<section id="ols-with-demographic-controls" class="level3" data-number="6.2">
+<h3 data-number="6.2" class="anchored" data-anchor-id="ols-with-demographic-controls"><span class="header-section-number">6.2</span> OLS with demographic controls</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>p_masc_role</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>gt_ols_masc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="fig-masc-role" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-masc-role-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Ib_MASC_files/figure-html/fig-masc-role-1.png" class="img-fluid figure-img" width="1950">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-masc-role-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;9: MASC overall ToM score by experimental role (P1 LEEN vs P2 CoCoLab) within each game.
-</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="cell">
-<details class="code-fold">
-<summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>p_masc_dim_role</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-<div class="cell-output-display">
-<div id="fig-masc-dim-role" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-masc-dim-role-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Ib_MASC_files/figure-html/fig-masc-dim-role-1.png" class="img-fluid figure-img" width="1950">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-masc-dim-role-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by game (columns) and dimension (rows).
-</figcaption>
-</figure>
-</div>
-</div>
-</div>
-</section>
-<section id="ols-with-demographic-controls" class="level3" data-number="6.3">
-<h3 data-number="6.3" class="anchored" data-anchor-id="ols-with-demographic-controls"><span class="header-section-number">6.3</span> OLS with demographic controls</h3>
-<div class="cell">
-<details class="code-fold">
-<summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>gt_ols_masc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-<div class="cell-output-display">
-<div id="uloqwxgloo" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#uloqwxgloo table {
+<div id="kckwnbhipq" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#kckwnbhipq table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#uloqwxgloo thead, #uloqwxgloo tbody, #uloqwxgloo tfoot, #uloqwxgloo tr, #uloqwxgloo td, #uloqwxgloo th {
+#kckwnbhipq thead, #kckwnbhipq tbody, #kckwnbhipq tfoot, #kckwnbhipq tr, #kckwnbhipq td, #kckwnbhipq th {
   border-style: none;
 }
 
-#uloqwxgloo p {
+#kckwnbhipq p {
   margin: 0;
   padding: 0;
 }
 
-#uloqwxgloo .gt_table {
+#kckwnbhipq .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2660,12 +2596,12 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-left-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_caption {
+#kckwnbhipq .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#uloqwxgloo .gt_title {
+#kckwnbhipq .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2677,7 +2613,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-bottom-width: 0;
 }
 
-#uloqwxgloo .gt_subtitle {
+#kckwnbhipq .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2689,7 +2625,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-top-width: 0;
 }
 
-#uloqwxgloo .gt_heading {
+#kckwnbhipq .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2701,13 +2637,13 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-right-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_bottom_border {
+#kckwnbhipq .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_col_headings {
+#kckwnbhipq .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2722,7 +2658,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-right-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_col_heading {
+#kckwnbhipq .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2742,7 +2678,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   overflow-x: hidden;
 }
 
-#uloqwxgloo .gt_column_spanner_outer {
+#kckwnbhipq .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2754,15 +2690,15 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   padding-right: 4px;
 }
 
-#uloqwxgloo .gt_column_spanner_outer:first-child {
+#kckwnbhipq .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#uloqwxgloo .gt_column_spanner_outer:last-child {
+#kckwnbhipq .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#uloqwxgloo .gt_column_spanner {
+#kckwnbhipq .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2774,11 +2710,11 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   width: 100%;
 }
 
-#uloqwxgloo .gt_spanner_row {
+#kckwnbhipq .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#uloqwxgloo .gt_group_heading {
+#kckwnbhipq .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2804,7 +2740,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   text-align: left;
 }
 
-#uloqwxgloo .gt_empty_group_heading {
+#kckwnbhipq .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2819,15 +2755,15 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   vertical-align: middle;
 }
 
-#uloqwxgloo .gt_from_md > :first-child {
+#kckwnbhipq .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#uloqwxgloo .gt_from_md > :last-child {
+#kckwnbhipq .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#uloqwxgloo .gt_row {
+#kckwnbhipq .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2846,7 +2782,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   overflow-x: hidden;
 }
 
-#uloqwxgloo .gt_stub {
+#kckwnbhipq .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2859,7 +2795,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   padding-right: 5px;
 }
 
-#uloqwxgloo .gt_stub_row_group {
+#kckwnbhipq .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2873,15 +2809,15 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   vertical-align: top;
 }
 
-#uloqwxgloo .gt_row_group_first td {
+#kckwnbhipq .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#uloqwxgloo .gt_row_group_first th {
+#kckwnbhipq .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#uloqwxgloo .gt_summary_row {
+#kckwnbhipq .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2891,16 +2827,16 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   padding-right: 5px;
 }
 
-#uloqwxgloo .gt_first_summary_row {
+#kckwnbhipq .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_first_summary_row.thick {
+#kckwnbhipq .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#uloqwxgloo .gt_last_summary_row {
+#kckwnbhipq .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2910,7 +2846,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-bottom-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_grand_summary_row {
+#kckwnbhipq .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2920,7 +2856,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   padding-right: 5px;
 }
 
-#uloqwxgloo .gt_first_grand_summary_row {
+#kckwnbhipq .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2930,7 +2866,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-top-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_last_grand_summary_row_top {
+#kckwnbhipq .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2940,11 +2876,11 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-bottom-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_striped {
+#kckwnbhipq .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#uloqwxgloo .gt_table_body {
+#kckwnbhipq .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2953,7 +2889,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-bottom-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_footnotes {
+#kckwnbhipq .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2967,7 +2903,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-right-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_footnote {
+#kckwnbhipq .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2976,7 +2912,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   padding-right: 5px;
 }
 
-#uloqwxgloo .gt_sourcenotes {
+#kckwnbhipq .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2990,7 +2926,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   border-right-color: #D3D3D3;
 }
 
-#uloqwxgloo .gt_sourcenote {
+#kckwnbhipq .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2998,72 +2934,72 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
   padding-right: 5px;
 }
 
-#uloqwxgloo .gt_left {
+#kckwnbhipq .gt_left {
   text-align: left;
 }
 
-#uloqwxgloo .gt_center {
+#kckwnbhipq .gt_center {
   text-align: center;
 }
 
-#uloqwxgloo .gt_right {
+#kckwnbhipq .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#uloqwxgloo .gt_font_normal {
+#kckwnbhipq .gt_font_normal {
   font-weight: normal;
 }
 
-#uloqwxgloo .gt_font_bold {
+#kckwnbhipq .gt_font_bold {
   font-weight: bold;
 }
 
-#uloqwxgloo .gt_font_italic {
+#kckwnbhipq .gt_font_italic {
   font-style: italic;
 }
 
-#uloqwxgloo .gt_super {
+#kckwnbhipq .gt_super {
   font-size: 65%;
 }
 
-#uloqwxgloo .gt_footnote_marks {
+#kckwnbhipq .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#uloqwxgloo .gt_asterisk {
+#kckwnbhipq .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#uloqwxgloo .gt_indent_1 {
+#kckwnbhipq .gt_indent_1 {
   text-indent: 5px;
 }
 
-#uloqwxgloo .gt_indent_2 {
+#kckwnbhipq .gt_indent_2 {
   text-indent: 10px;
 }
 
-#uloqwxgloo .gt_indent_3 {
+#kckwnbhipq .gt_indent_3 {
   text-indent: 15px;
 }
 
-#uloqwxgloo .gt_indent_4 {
+#kckwnbhipq .gt_indent_4 {
   text-indent: 20px;
 }
 
-#uloqwxgloo .gt_indent_5 {
+#kckwnbhipq .gt_indent_5 {
   text-indent: 25px;
 }
 
-#uloqwxgloo .katex-display {
+#kckwnbhipq .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#uloqwxgloo div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#kckwnbhipq div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -3127,7 +3063,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="Outcome: Cognitive ToM (%)  Outcome">Cognitive ToM (%)</td>
-<td class="gt_row gt_left" headers="Outcome: Cognitive ToM (%)  Predictor">Gender: Female vs Male</td>
+<td class="gt_row gt_left" headers="Outcome: Cognitive ToM (%)  Predictor">genderMale</td>
 <td class="gt_row gt_right" headers="Outcome: Cognitive ToM (%)  beta">0.014</td>
 <td class="gt_row gt_right" headers="Outcome: Cognitive ToM (%)  SE">0.014</td>
 <td class="gt_row gt_right" headers="Outcome: Cognitive ToM (%)  CI_lo">-0.015</td>
@@ -3185,7 +3121,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="Outcome: Affective ToM (%)  Outcome">Affective ToM (%)</td>
-<td class="gt_row gt_left" headers="Outcome: Affective ToM (%)  Predictor">Gender: Female vs Male</td>
+<td class="gt_row gt_left" headers="Outcome: Affective ToM (%)  Predictor">genderMale</td>
 <td class="gt_row gt_right" headers="Outcome: Affective ToM (%)  beta">0.026</td>
 <td class="gt_row gt_right" headers="Outcome: Affective ToM (%)  SE">0.017</td>
 <td class="gt_row gt_right" headers="Outcome: Affective ToM (%)  CI_lo">-0.007</td>
@@ -3243,7 +3179,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="Outcome: Overall ToM (0–40)  Outcome">Overall ToM (0–40)</td>
-<td class="gt_row gt_left" headers="Outcome: Overall ToM (0–40)  Predictor">Gender: Female vs Male</td>
+<td class="gt_row gt_left" headers="Outcome: Overall ToM (0–40)  Predictor">genderMale</td>
 <td class="gt_row gt_right" headers="Outcome: Overall ToM (0–40)  beta">0.140</td>
 <td class="gt_row gt_right" headers="Outcome: Overall ToM (0–40)  SE">0.610</td>
 <td class="gt_row gt_right" headers="Outcome: Overall ToM (0–40)  CI_lo">-1.068</td>
@@ -3277,7 +3213,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>p_forest_masc8</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>p_forest_masc8</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <div id="fig-forest-masc8" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -3286,7 +3222,7 @@ Figure&nbsp;10: MASC affective and cognitive ToM accuracy by role, faceted by ga
 <img src="Ib_MASC_files/figure-html/fig-forest-masc8-1.png" class="img-fluid figure-img" width="1350">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-forest-masc8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;11: Forest plot: OLS β with 95% CI for MASC outcomes (game + gender + role). Dashed line = 0.
+Figure&nbsp;8: Forest plot: OLS β with 95% CI for MASC outcomes (game + gender + role). Top panel: Overall ToM (0–45 scale); bottom panel: Affective ToM and Cognitive ToM overlaid (both proportion scale, 0–1). Free x-axis per panel. Dashed line = 0.
 </figcaption>
 </figure>
 </div>
@@ -3314,26 +3250,26 @@ Note
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>tab_resp_times</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>tab_resp_times</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="ndsortnbym" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#ndsortnbym table {
+<div id="urjnehxfja" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#urjnehxfja table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#ndsortnbym thead, #ndsortnbym tbody, #ndsortnbym tfoot, #ndsortnbym tr, #ndsortnbym td, #ndsortnbym th {
+#urjnehxfja thead, #urjnehxfja tbody, #urjnehxfja tfoot, #urjnehxfja tr, #urjnehxfja td, #urjnehxfja th {
   border-style: none;
 }
 
-#ndsortnbym p {
+#urjnehxfja p {
   margin: 0;
   padding: 0;
 }
 
-#ndsortnbym .gt_table {
+#urjnehxfja .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3359,12 +3295,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_caption {
+#urjnehxfja .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#ndsortnbym .gt_title {
+#urjnehxfja .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3376,7 +3312,7 @@ Note
   border-bottom-width: 0;
 }
 
-#ndsortnbym .gt_subtitle {
+#urjnehxfja .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3388,7 +3324,7 @@ Note
   border-top-width: 0;
 }
 
-#ndsortnbym .gt_heading {
+#urjnehxfja .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3400,13 +3336,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_bottom_border {
+#urjnehxfja .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_col_headings {
+#urjnehxfja .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3421,7 +3357,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_col_heading {
+#urjnehxfja .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3441,7 +3377,7 @@ Note
   overflow-x: hidden;
 }
 
-#ndsortnbym .gt_column_spanner_outer {
+#urjnehxfja .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3453,15 +3389,15 @@ Note
   padding-right: 4px;
 }
 
-#ndsortnbym .gt_column_spanner_outer:first-child {
+#urjnehxfja .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#ndsortnbym .gt_column_spanner_outer:last-child {
+#urjnehxfja .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#ndsortnbym .gt_column_spanner {
+#urjnehxfja .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3473,11 +3409,11 @@ Note
   width: 100%;
 }
 
-#ndsortnbym .gt_spanner_row {
+#urjnehxfja .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#ndsortnbym .gt_group_heading {
+#urjnehxfja .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3503,7 +3439,7 @@ Note
   text-align: left;
 }
 
-#ndsortnbym .gt_empty_group_heading {
+#urjnehxfja .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3518,15 +3454,15 @@ Note
   vertical-align: middle;
 }
 
-#ndsortnbym .gt_from_md > :first-child {
+#urjnehxfja .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#ndsortnbym .gt_from_md > :last-child {
+#urjnehxfja .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#ndsortnbym .gt_row {
+#urjnehxfja .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3545,7 +3481,7 @@ Note
   overflow-x: hidden;
 }
 
-#ndsortnbym .gt_stub {
+#urjnehxfja .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3558,7 +3494,7 @@ Note
   padding-right: 5px;
 }
 
-#ndsortnbym .gt_stub_row_group {
+#urjnehxfja .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3572,15 +3508,15 @@ Note
   vertical-align: top;
 }
 
-#ndsortnbym .gt_row_group_first td {
+#urjnehxfja .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#ndsortnbym .gt_row_group_first th {
+#urjnehxfja .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#ndsortnbym .gt_summary_row {
+#urjnehxfja .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3590,16 +3526,16 @@ Note
   padding-right: 5px;
 }
 
-#ndsortnbym .gt_first_summary_row {
+#urjnehxfja .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_first_summary_row.thick {
+#urjnehxfja .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#ndsortnbym .gt_last_summary_row {
+#urjnehxfja .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3609,7 +3545,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_grand_summary_row {
+#urjnehxfja .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3619,7 +3555,7 @@ Note
   padding-right: 5px;
 }
 
-#ndsortnbym .gt_first_grand_summary_row {
+#urjnehxfja .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3629,7 +3565,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_last_grand_summary_row_top {
+#urjnehxfja .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3639,11 +3575,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_striped {
+#urjnehxfja .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#ndsortnbym .gt_table_body {
+#urjnehxfja .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3652,7 +3588,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_footnotes {
+#urjnehxfja .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3666,7 +3602,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_footnote {
+#urjnehxfja .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3675,7 +3611,7 @@ Note
   padding-right: 5px;
 }
 
-#ndsortnbym .gt_sourcenotes {
+#urjnehxfja .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3689,7 +3625,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ndsortnbym .gt_sourcenote {
+#urjnehxfja .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -3697,72 +3633,72 @@ Note
   padding-right: 5px;
 }
 
-#ndsortnbym .gt_left {
+#urjnehxfja .gt_left {
   text-align: left;
 }
 
-#ndsortnbym .gt_center {
+#urjnehxfja .gt_center {
   text-align: center;
 }
 
-#ndsortnbym .gt_right {
+#urjnehxfja .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#ndsortnbym .gt_font_normal {
+#urjnehxfja .gt_font_normal {
   font-weight: normal;
 }
 
-#ndsortnbym .gt_font_bold {
+#urjnehxfja .gt_font_bold {
   font-weight: bold;
 }
 
-#ndsortnbym .gt_font_italic {
+#urjnehxfja .gt_font_italic {
   font-style: italic;
 }
 
-#ndsortnbym .gt_super {
+#urjnehxfja .gt_super {
   font-size: 65%;
 }
 
-#ndsortnbym .gt_footnote_marks {
+#urjnehxfja .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#ndsortnbym .gt_asterisk {
+#urjnehxfja .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#ndsortnbym .gt_indent_1 {
+#urjnehxfja .gt_indent_1 {
   text-indent: 5px;
 }
 
-#ndsortnbym .gt_indent_2 {
+#urjnehxfja .gt_indent_2 {
   text-indent: 10px;
 }
 
-#ndsortnbym .gt_indent_3 {
+#urjnehxfja .gt_indent_3 {
   text-indent: 15px;
 }
 
-#ndsortnbym .gt_indent_4 {
+#urjnehxfja .gt_indent_4 {
   text-indent: 20px;
 }
 
-#ndsortnbym .gt_indent_5 {
+#urjnehxfja .gt_indent_5 {
   text-indent: 25px;
 }
 
-#ndsortnbym .katex-display {
+#urjnehxfja .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#ndsortnbym div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#urjnehxfja div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -3869,7 +3805,7 @@ N = 32<span class="gt_footnote_marks" style="white-space:nowrap;font-style:itali
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>p_masc_rt</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>p_masc_rt</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <div id="fig-masc-rt-violin" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -3878,7 +3814,7 @@ N = 32<span class="gt_footnote_marks" style="white-space:nowrap;font-style:itali
 <img src="Ib_MASC_files/figure-html/fig-masc-rt-violin-1.png" class="img-fluid figure-img" width="1350">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-masc-rt-violin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;12: Distribution of MASC response times by dimension (overall / affective / cognitive) across games. Faster response times may reflect overconfidence or heuristic use; slower times suggest deliberative mentalising.
+Figure&nbsp;9: Distribution of MASC response times by dimension (overall / affective / cognitive) across games. Faster response times may reflect overconfidence or heuristic use; slower times suggest deliberative mentalising.
 </figcaption>
 </figure>
 </div>
@@ -3887,16 +3823,16 @@ Figure&nbsp;12: Distribution of MASC response times by dimension (overall / affe
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>p_masc_speed_accuracy</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>p_masc_rt_cond</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="fig-masc-speed-accuracy" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-masc-rt-cond" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-masc-speed-accuracy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Ib_MASC_files/figure-html/fig-masc-speed-accuracy-1.png" class="img-fluid figure-img" width="1050">
+<div aria-describedby="fig-masc-rt-cond-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Ib_MASC_files/figure-html/fig-masc-rt-cond-1.png" class="img-fluid figure-img" width="1650">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-masc-speed-accuracy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;13: Average MASC response time vs overall ToM accuracy. OLS line fitted on pooled sample; annotation reports β, R², p-value.
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-masc-rt-cond-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;10: MASC average response times (Overall / Affective / Cognitive) by gender (top) and experimental role (bottom), pooled across game conditions. Mann-Whitney U test with rank-biserial r annotated per facet.
 </figcaption>
 </figure>
 </div>
@@ -3912,7 +3848,7 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Speed–accuracy trade-off in ToM.</strong> If participants who respond faster are less accurate, this suggests a speed–accuracy trade-off: quick responses may rely on superficial heuristics rather than genuine mentalising. A near-zero correlation indicates speed and accuracy are independent.</p>
+<p><strong>Response time differences by gender and role.</strong> A significant Mann-Whitney result would indicate that one group responds systematically faster or slower across MASC dimensions — potentially reflecting differences in deliberative mentalising strategies, not just accuracy. Results should be interpreted alongside the ToM score conditioning (see § Conditioning on gender and role).</p>
 </div>
 </div>
 </section>
@@ -4408,320 +4344,294 @@ Note
   }
   loadGiscus();
 </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "MASC (ToM)"</span></span>
-<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a><span class="an">subtitle:</span><span class="co"> "Movie for the Assessment of Social Cognition · GTEMO Experiment"</span></span>
-<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span><span class="co"> "Research Team"</span></span>
-<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> today</span></span>
-<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
-<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
-<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a><span class="co">    theme: flatly</span></span>
-<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a><span class="co">    toc: true</span></span>
-<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a><span class="co">    toc-depth: 3</span></span>
-<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a><span class="co">    toc-title: "Contents"</span></span>
-<span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a><span class="co">    number-sections: true</span></span>
-<span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a><span class="co">    code-fold: true</span></span>
-<span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a><span class="co">    code-summary: "Show code"</span></span>
-<span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a><span class="co">    code-tools: true</span></span>
-<span id="cb20-16"><a href="#cb20-16" aria-hidden="true" tabindex="-1"></a><span class="co">    fig-width: 10</span></span>
-<span id="cb20-17"><a href="#cb20-17" aria-hidden="true" tabindex="-1"></a><span class="co">    fig-height: 6</span></span>
-<span id="cb20-18"><a href="#cb20-18" aria-hidden="true" tabindex="-1"></a><span class="co">    fig-dpi: 150</span></span>
-<span id="cb20-19"><a href="#cb20-19" aria-hidden="true" tabindex="-1"></a><span class="co">    smooth-scroll: true</span></span>
-<span id="cb20-20"><a href="#cb20-20" aria-hidden="true" tabindex="-1"></a><span class="an">execute:</span></span>
-<span id="cb20-21"><a href="#cb20-21" aria-hidden="true" tabindex="-1"></a><span class="co">  echo: true</span></span>
-<span id="cb20-22"><a href="#cb20-22" aria-hidden="true" tabindex="-1"></a><span class="co">  warning: false</span></span>
-<span id="cb20-23"><a href="#cb20-23" aria-hidden="true" tabindex="-1"></a><span class="co">  message: false</span></span>
-<span id="cb20-24"><a href="#cb20-24" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb20-25"><a href="#cb20-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-26"><a href="#cb20-26" aria-hidden="true" tabindex="-1"></a><span class="in">```{r setup}</span></span>
-<span id="cb20-27"><a href="#cb20-27" aria-hidden="true" tabindex="-1"></a><span class="co">#| include: false</span></span>
-<span id="cb20-28"><a href="#cb20-28" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
-<span id="cb20-29"><a href="#cb20-29" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(gtsummary)</span>
-<span id="cb20-30"><a href="#cb20-30" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(gt)</span>
-<span id="cb20-31"><a href="#cb20-31" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
-<span id="cb20-32"><a href="#cb20-32" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
-<span id="cb20-33"><a href="#cb20-33" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(scales)</span>
-<span id="cb20-34"><a href="#cb20-34" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(rstatix)</span>
-<span id="cb20-35"><a href="#cb20-35" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(skimr)</span>
-<span id="cb20-36"><a href="#cb20-36" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psych)</span>
-<span id="cb20-37"><a href="#cb20-37" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-38"><a href="#cb20-38" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"../../../data/df_individual_all.csv"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb20-39"><a href="#cb20-39" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
-<span id="cb20-40"><a href="#cb20-40" aria-hidden="true" tabindex="-1"></a>    <span class="at">game_id =</span> <span class="fu">factor</span>(game_id, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"BS"</span>,<span class="st">"MP"</span>,<span class="st">"PD"</span>,<span class="st">"SH"</span>)),</span>
-<span id="cb20-41"><a href="#cb20-41" aria-hidden="true" tabindex="-1"></a>    <span class="at">gender  =</span> <span class="fu">factor</span>(gender_dummy, <span class="at">levels =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>), <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Male"</span>, <span class="st">"Female"</span>)),</span>
-<span id="cb20-42"><a href="#cb20-42" aria-hidden="true" tabindex="-1"></a>    <span class="at">role    =</span> <span class="fu">factor</span>(SINFO_role,   <span class="at">levels =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>), <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"P1 (LEEN)"</span>, <span class="st">"P2 (CoCoLab)"</span>))</span>
-<span id="cb20-43"><a href="#cb20-43" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb20-44"><a href="#cb20-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-45"><a href="#cb20-45" aria-hidden="true" tabindex="-1"></a>col_game <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"BS"</span> <span class="ot">=</span> <span class="st">"#4C72B0"</span>, <span class="st">"MP"</span> <span class="ot">=</span> <span class="st">"#DD8452"</span>,</span>
-<span id="cb20-46"><a href="#cb20-46" aria-hidden="true" tabindex="-1"></a>              <span class="st">"PD"</span> <span class="ot">=</span> <span class="st">"#55A868"</span>, <span class="st">"SH"</span> <span class="ot">=</span> <span class="st">"#C44E52"</span>)</span>
-<span id="cb20-47"><a href="#cb20-47" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-48"><a href="#cb20-48" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">"code.R"</span>)</span>
-<span id="cb20-49"><a href="#cb20-49" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-50"><a href="#cb20-50" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-51"><a href="#cb20-51" aria-hidden="true" tabindex="-1"></a><span class="fu">## Background</span></span>
-<span id="cb20-52"><a href="#cb20-52" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-53"><a href="#cb20-53" aria-hidden="true" tabindex="-1"></a>**Theory of Mind (ToM)** is the ability to attribute mental states — beliefs, intentions, desires, emotions — to others and to understand that these may differ from one's own. It is a core dimension of social cognition and underlies strategic behaviour in interactive settings: anticipating what others know, want, and believe is a prerequisite for effective communication, negotiation, and cooperation.</span>
-<span id="cb20-54"><a href="#cb20-54" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-55"><a href="#cb20-55" aria-hidden="true" tabindex="-1"></a>The **Movie for the Assessment of Social Cognition (MASC)** is a validated film-based instrument developed by Dziobek et al. (2006). Participants watch short video clips of social interactions and answer multiple-choice questions about the characters' thoughts and feelings. The MASC is designed to capture *ecological* ToM by embedding mental-state inference in naturalistic, dynamic social scenes — closer to real-world interaction than classic vignette-based tasks.</span>
-<span id="cb20-56"><a href="#cb20-56" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-57"><a href="#cb20-57" aria-hidden="true" tabindex="-1"></a>The instrument yields five scores:</span>
-<span id="cb20-58"><a href="#cb20-58" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-59"><a href="#cb20-59" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Variable <span class="pp">|</span> Description <span class="pp">|</span> Scale <span class="pp">|</span></span>
-<span id="cb20-60"><a href="#cb20-60" aria-hidden="true" tabindex="-1"></a><span class="pp">|----------|-------------|-------|</span></span>
-<span id="cb20-61"><a href="#cb20-61" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_ToM_score`</span> <span class="pp">|</span> Total correct ToM responses <span class="pp">|</span> 0 – 40 <span class="pp">|</span></span>
-<span id="cb20-62"><a href="#cb20-62" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_dimToM_score`</span> <span class="pp">|</span> *Diminishing* errors — under-mentalising <span class="pp">|</span> 0 – 36 <span class="pp">|</span></span>
-<span id="cb20-63"><a href="#cb20-63" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_excToM_score`</span> <span class="pp">|</span> *Exceeding* errors — over-mentalising <span class="pp">|</span> 0 – 36 <span class="pp">|</span></span>
-<span id="cb20-64"><a href="#cb20-64" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_noToM_score`</span> <span class="pp">|</span> *No ToM* errors — no mental-state attribution <span class="pp">|</span> 0 – 36 <span class="pp">|</span></span>
-<span id="cb20-65"><a href="#cb20-65" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_attention_score`</span> <span class="pp">|</span> Correct attention-check items (control) <span class="pp">|</span> 0 – 15 <span class="pp">|</span></span>
-<span id="cb20-66"><a href="#cb20-66" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-67"><a href="#cb20-67" aria-hidden="true" tabindex="-1"></a>Items are further classified as **affective** (emotion inference, 17 items) or **cognitive** (belief/intention inference, 28 items), yielding two proportion scores (<span class="in">`MASC_affective_perc_score`</span>, <span class="in">`MASC_cognitive_perc_score`</span>) that allow dissociation of the two ToM components.</span>
-<span id="cb20-68"><a href="#cb20-68" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-69"><a href="#cb20-69" aria-hidden="true" tabindex="-1"></a><span class="fu">## Data overview</span></span>
-<span id="cb20-70"><a href="#cb20-70" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-73"><a href="#cb20-73" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-74"><a href="#cb20-74" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: masc-overview</span></span>
-<span id="cb20-75"><a href="#cb20-75" aria-hidden="true" tabindex="-1"></a><span class="co">#| tbl-cap: "Descriptive skim of MASC variables including the attention control score."</span></span>
-<span id="cb20-76"><a href="#cb20-76" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
-<span id="cb20-77"><a href="#cb20-77" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(game_id,</span>
-<span id="cb20-78"><a href="#cb20-78" aria-hidden="true" tabindex="-1"></a>         MASC_ToM_score, MASC_dimToM_score, MASC_excToM_score,</span>
-<span id="cb20-79"><a href="#cb20-79" aria-hidden="true" tabindex="-1"></a>         MASC_noToM_score, MASC_attention_score,</span>
-<span id="cb20-80"><a href="#cb20-80" aria-hidden="true" tabindex="-1"></a>         MASC_affective_perc_score, MASC_cognitive_perc_score) <span class="sc">|&gt;</span></span>
-<span id="cb20-81"><a href="#cb20-81" aria-hidden="true" tabindex="-1"></a>  <span class="fu">skim</span>()</span>
-<span id="cb20-82"><a href="#cb20-82" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-83"><a href="#cb20-83" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-84"><a href="#cb20-84" aria-hidden="true" tabindex="-1"></a><span class="fu">## Descriptive statistics by game</span></span>
-<span id="cb20-85"><a href="#cb20-85" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-88"><a href="#cb20-88" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-89"><a href="#cb20-89" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-masc</span></span>
-<span id="cb20-90"><a href="#cb20-90" aria-hidden="true" tabindex="-1"></a>tab_masc</span>
-<span id="cb20-91"><a href="#cb20-91" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-92"><a href="#cb20-92" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-93"><a href="#cb20-93" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
-<span id="cb20-94"><a href="#cb20-94" aria-hidden="true" tabindex="-1"></a>Statistics are median (Q1, Q3). The Kruskal-Wallis test checks whether distributions differ across the 4 games; η² quantifies the effect size (small ≥ 0.01, medium ≥ 0.06, large ≥ 0.14). A significant p indicates heterogeneity in ToM profiles across games — relevant for interpreting group-level strategic differences in the behaviour sections.</span>
-<span id="cb20-95"><a href="#cb20-95" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb20-96"><a href="#cb20-96" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-97"><a href="#cb20-97" aria-hidden="true" tabindex="-1"></a><span class="fu">## Affective vs cognitive ToM</span></span>
-<span id="cb20-98"><a href="#cb20-98" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-99"><a href="#cb20-99" aria-hidden="true" tabindex="-1"></a><span class="fu">### Sample-level summary</span></span>
-<span id="cb20-100"><a href="#cb20-100" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-103"><a href="#cb20-103" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-104"><a href="#cb20-104" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: aff-cog-summary</span></span>
-<span id="cb20-105"><a href="#cb20-105" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
-<span id="cb20-106"><a href="#cb20-106" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="st">`</span><span class="at">Affective ToM</span><span class="st">`</span> <span class="ot">=</span> MASC_affective_perc_score,</span>
-<span id="cb20-107"><a href="#cb20-107" aria-hidden="true" tabindex="-1"></a>         <span class="st">`</span><span class="at">Cognitive ToM</span><span class="st">`</span> <span class="ot">=</span> MASC_cognitive_perc_score) <span class="sc">|&gt;</span></span>
-<span id="cb20-108"><a href="#cb20-108" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(<span class="fu">everything</span>(), <span class="at">names_to =</span> <span class="st">"Dimension"</span>, <span class="at">values_to =</span> <span class="st">"score"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb20-109"><a href="#cb20-109" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(Dimension) <span class="sc">|&gt;</span></span>
-<span id="cb20-110"><a href="#cb20-110" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
-<span id="cb20-111"><a href="#cb20-111" aria-hidden="true" tabindex="-1"></a>    <span class="at">Median =</span> <span class="fu">median</span>(score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb20-112"><a href="#cb20-112" aria-hidden="true" tabindex="-1"></a>    <span class="at">Q1     =</span> <span class="fu">quantile</span>(score, <span class="fl">0.25</span>, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb20-113"><a href="#cb20-113" aria-hidden="true" tabindex="-1"></a>    <span class="at">Q3     =</span> <span class="fu">quantile</span>(score, <span class="fl">0.75</span>, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb20-114"><a href="#cb20-114" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
-<span id="cb20-115"><a href="#cb20-115" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb20-116"><a href="#cb20-116" aria-hidden="true" tabindex="-1"></a>  <span class="fu">gt</span>() <span class="sc">|&gt;</span></span>
-<span id="cb20-117"><a href="#cb20-117" aria-hidden="true" tabindex="-1"></a>  <span class="fu">fmt_number</span>(<span class="at">columns =</span> <span class="fu">c</span>(Median, Q1, Q3), <span class="at">decimals =</span> <span class="dv">3</span>) <span class="sc">|&gt;</span></span>
-<span id="cb20-118"><a href="#cb20-118" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_header</span>(<span class="at">title =</span> <span class="st">"Affective vs Cognitive ToM: sample-level summary (median, IQR)"</span>)</span>
-<span id="cb20-119"><a href="#cb20-119" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-120"><a href="#cb20-120" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-121"><a href="#cb20-121" aria-hidden="true" tabindex="-1"></a>The following tests whether affective and cognitive ToM accuracy differ within individuals (paired Wilcoxon signed-rank, as scores are bounded proportions).</span>
-<span id="cb20-122"><a href="#cb20-122" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-125"><a href="#cb20-125" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-126"><a href="#cb20-126" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: aff-cog-test</span></span>
-<span id="cb20-127"><a href="#cb20-127" aria-hidden="true" tabindex="-1"></a><span class="fu">tibble</span>(</span>
-<span id="cb20-128"><a href="#cb20-128" aria-hidden="true" tabindex="-1"></a>  <span class="at">Statistic      =</span> <span class="fu">c</span>(<span class="st">"V (Wilcoxon)"</span>, <span class="st">"p-value"</span>, <span class="st">"Pseudo-median diff. (H-L)"</span>,</span>
-<span id="cb20-129"><a href="#cb20-129" aria-hidden="true" tabindex="-1"></a>                     <span class="st">"95% CI lower"</span>, <span class="st">"95% CI upper"</span>,</span>
-<span id="cb20-130"><a href="#cb20-130" aria-hidden="true" tabindex="-1"></a>                     <span class="st">"Effect size r"</span>, <span class="st">"Magnitude"</span>),</span>
-<span id="cb20-131"><a href="#cb20-131" aria-hidden="true" tabindex="-1"></a>  <span class="at">Value          =</span> <span class="fu">c</span>(</span>
-<span id="cb20-132"><a href="#cb20-132" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_res<span class="sc">$</span>statistic,  <span class="dv">1</span>),</span>
-<span id="cb20-133"><a href="#cb20-133" aria-hidden="true" tabindex="-1"></a>    <span class="fu">signif</span>(wilcox_res<span class="sc">$</span>p.value,   <span class="dv">3</span>),</span>
-<span id="cb20-134"><a href="#cb20-134" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_res<span class="sc">$</span>estimate,   <span class="dv">4</span>),</span>
-<span id="cb20-135"><a href="#cb20-135" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_res<span class="sc">$</span>conf.int[<span class="dv">1</span>],<span class="dv">4</span>),</span>
-<span id="cb20-136"><a href="#cb20-136" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_res<span class="sc">$</span>conf.int[<span class="dv">2</span>],<span class="dv">4</span>),</span>
-<span id="cb20-137"><a href="#cb20-137" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_es<span class="sc">$</span>effsize,     <span class="dv">3</span>),</span>
-<span id="cb20-138"><a href="#cb20-138" aria-hidden="true" tabindex="-1"></a>    <span class="fu">as.character</span>(wilcox_es<span class="sc">$</span>magnitude)</span>
-<span id="cb20-139"><a href="#cb20-139" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb20-140"><a href="#cb20-140" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
-<span id="cb20-141"><a href="#cb20-141" aria-hidden="true" tabindex="-1"></a>  <span class="fu">gt</span>() <span class="sc">|&gt;</span></span>
-<span id="cb20-142"><a href="#cb20-142" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_header</span>(</span>
-<span id="cb20-143"><a href="#cb20-143" aria-hidden="true" tabindex="-1"></a>    <span class="at">title    =</span> <span class="st">"Wilcoxon signed-rank: Affective vs Cognitive ToM"</span>,</span>
-<span id="cb20-144"><a href="#cb20-144" aria-hidden="true" tabindex="-1"></a>    <span class="at">subtitle =</span> <span class="st">"Pseudo-median difference = Hodges-Lehmann estimator (Affective \u2212 Cognitive)"</span></span>
-<span id="cb20-145"><a href="#cb20-145" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb20-146"><a href="#cb20-146" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_style</span>(<span class="at">style =</span> <span class="fu">cell_text</span>(<span class="at">weight =</span> <span class="st">"bold"</span>),</span>
-<span id="cb20-147"><a href="#cb20-147" aria-hidden="true" tabindex="-1"></a>            <span class="at">locations =</span> <span class="fu">cells_column_labels</span>())</span>
-<span id="cb20-148"><a href="#cb20-148" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-149"><a href="#cb20-149" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-150"><a href="#cb20-150" aria-hidden="true" tabindex="-1"></a><span class="fu">## Figures</span></span>
-<span id="cb20-151"><a href="#cb20-151" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-152"><a href="#cb20-152" aria-hidden="true" tabindex="-1"></a><span class="fu">### Response type distribution</span></span>
-<span id="cb20-153"><a href="#cb20-153" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-156"><a href="#cb20-156" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-157"><a href="#cb20-157" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-stacked</span></span>
-<span id="cb20-158"><a href="#cb20-158" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Average proportion of the 4 MASC response types per experimental condition. Correct responses dominate; diminishing (under-mentalising) is the most frequent error type, consistent with non-clinical samples."</span></span>
-<span id="cb20-159"><a href="#cb20-159" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb20-160"><a href="#cb20-160" aria-hidden="true" tabindex="-1"></a>p_stacked</span>
-<span id="cb20-161"><a href="#cb20-161" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-162"><a href="#cb20-162" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-163"><a href="#cb20-163" aria-hidden="true" tabindex="-1"></a><span class="fu">### ToM score distribution by game</span></span>
-<span id="cb20-164"><a href="#cb20-164" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-167"><a href="#cb20-167" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-168"><a href="#cb20-168" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-violin-tom</span></span>
-<span id="cb20-169"><a href="#cb20-169" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Distribution of total correct ToM score (0–40) by experimental condition."</span></span>
-<span id="cb20-170"><a href="#cb20-170" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb20-171"><a href="#cb20-171" aria-hidden="true" tabindex="-1"></a>p_violin_tom</span>
-<span id="cb20-172"><a href="#cb20-172" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-173"><a href="#cb20-173" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-174"><a href="#cb20-174" aria-hidden="true" tabindex="-1"></a><span class="fu">### MASC dimensions heatmap</span></span>
-<span id="cb20-175"><a href="#cb20-175" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-178"><a href="#cb20-178" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-179"><a href="#cb20-179" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-heatmap</span></span>
-<span id="cb20-180"><a href="#cb20-180" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Within-variable standardised means (z-scores) across games — colour encodes relative position within each dimension. Cell labels show raw means; Affective (%) and Cognitive (%) labels are multiplied ×100 for readability."</span></span>
-<span id="cb20-181"><a href="#cb20-181" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb20-182"><a href="#cb20-182" aria-hidden="true" tabindex="-1"></a>p_heat_masc</span>
-<span id="cb20-183"><a href="#cb20-183" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-184"><a href="#cb20-184" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-185"><a href="#cb20-185" aria-hidden="true" tabindex="-1"></a><span class="fu">### Affective vs Cognitive ToM by game</span></span>
-<span id="cb20-186"><a href="#cb20-186" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-189"><a href="#cb20-189" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-190"><a href="#cb20-190" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-aff-cog</span></span>
-<span id="cb20-191"><a href="#cb20-191" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Distributions of affective and cognitive ToM accuracy by experimental condition. Accuracy displayed as proportion (0–1)."</span></span>
-<span id="cb20-192"><a href="#cb20-192" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
-<span id="cb20-193"><a href="#cb20-193" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 4</span></span>
-<span id="cb20-194"><a href="#cb20-194" aria-hidden="true" tabindex="-1"></a>p_aff_cog</span>
-<span id="cb20-195"><a href="#cb20-195" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-196"><a href="#cb20-196" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-197"><a href="#cb20-197" aria-hidden="true" tabindex="-1"></a><span class="fu">### Cognitive vs affective ToM scatter (pooled sample)</span></span>
-<span id="cb20-198"><a href="#cb20-198" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-201"><a href="#cb20-201" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-202"><a href="#cb20-202" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-scatter</span></span>
-<span id="cb20-203"><a href="#cb20-203" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Pooled scatter of cognitive vs affective ToM accuracy with a single OLS regression line (grey). The top-left label reports β, R², and significance. Points coloured by game."</span></span>
-<span id="cb20-204"><a href="#cb20-204" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 7</span></span>
-<span id="cb20-205"><a href="#cb20-205" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb20-206"><a href="#cb20-206" aria-hidden="true" tabindex="-1"></a>p_scatter</span>
-<span id="cb20-207"><a href="#cb20-207" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-208"><a href="#cb20-208" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-209"><a href="#cb20-209" aria-hidden="true" tabindex="-1"></a><span class="fu">### Attention control vs ToM scores</span></span>
-<span id="cb20-210"><a href="#cb20-210" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-211"><a href="#cb20-211" aria-hidden="true" tabindex="-1"></a>The MASC includes attention-check items that do not require mental-state inference. Correlating the attention score with ToM scores helps assess whether performance differences are driven by general task engagement rather than ToM ability per se.</span>
-<span id="cb20-212"><a href="#cb20-212" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-215"><a href="#cb20-215" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-216"><a href="#cb20-216" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-attention</span></span>
-<span id="cb20-217"><a href="#cb20-217" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Scatter plots of the MASC attention-check score against overall ToM score (left), affective ToM accuracy (centre), and cognitive ToM accuracy (right). OLS line with 95% CI; annotation reports β, R², p-value. Points coloured by game."</span></span>
-<span id="cb20-218"><a href="#cb20-218" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
-<span id="cb20-219"><a href="#cb20-219" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 4</span></span>
-<span id="cb20-220"><a href="#cb20-220" aria-hidden="true" tabindex="-1"></a>p_attention_panel</span>
-<span id="cb20-221"><a href="#cb20-221" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-222"><a href="#cb20-222" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-223"><a href="#cb20-223" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
-<span id="cb20-224"><a href="#cb20-224" aria-hidden="true" tabindex="-1"></a>A strong positive association between attention score and ToM scores would indicate that overall task engagement (rather than ToM specifically) drives performance. A weak or absent association is more consistent with ToM scores reflecting the construct of interest.</span>
-<span id="cb20-225"><a href="#cb20-225" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb20-226"><a href="#cb20-226" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-227"><a href="#cb20-227" aria-hidden="true" tabindex="-1"></a><span class="fu">## Conditioning on gender and role</span></span>
-<span id="cb20-228"><a href="#cb20-228" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-229"><a href="#cb20-229" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
-<span id="cb20-230"><a href="#cb20-230" aria-hidden="true" tabindex="-1"></a>Distributions stratified by gender and role, followed by OLS models with game, gender, and role entered simultaneously. Reference category: game = BS, gender = Male, role = P1 (LEEN).</span>
-<span id="cb20-231"><a href="#cb20-231" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb20-232"><a href="#cb20-232" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-233"><a href="#cb20-233" aria-hidden="true" tabindex="-1"></a><span class="fu">### MASC by gender</span></span>
-<span id="cb20-234"><a href="#cb20-234" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-237"><a href="#cb20-237" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-238"><a href="#cb20-238" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-masc-gender</span></span>
-<span id="cb20-239"><a href="#cb20-239" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "MASC overall ToM score by gender within each game condition. Violin + box plot."</span></span>
-<span id="cb20-240"><a href="#cb20-240" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
-<span id="cb20-241"><a href="#cb20-241" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb20-242"><a href="#cb20-242" aria-hidden="true" tabindex="-1"></a>p_masc_gender</span>
-<span id="cb20-243"><a href="#cb20-243" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-244"><a href="#cb20-244" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-247"><a href="#cb20-247" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-248"><a href="#cb20-248" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-masc-dim-gender</span></span>
-<span id="cb20-249"><a href="#cb20-249" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "MASC affective and cognitive ToM accuracy by gender, faceted by game (columns) and dimension (rows)."</span></span>
-<span id="cb20-250"><a href="#cb20-250" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
-<span id="cb20-251"><a href="#cb20-251" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 7</span></span>
-<span id="cb20-252"><a href="#cb20-252" aria-hidden="true" tabindex="-1"></a>p_masc_dim_gender</span>
-<span id="cb20-253"><a href="#cb20-253" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-254"><a href="#cb20-254" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-255"><a href="#cb20-255" aria-hidden="true" tabindex="-1"></a><span class="fu">### MASC by role</span></span>
-<span id="cb20-256"><a href="#cb20-256" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-259"><a href="#cb20-259" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-260"><a href="#cb20-260" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-masc-role</span></span>
-<span id="cb20-261"><a href="#cb20-261" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "MASC overall ToM score by experimental role (P1 LEEN vs P2 CoCoLab) within each game."</span></span>
-<span id="cb20-262"><a href="#cb20-262" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
-<span id="cb20-263"><a href="#cb20-263" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb20-264"><a href="#cb20-264" aria-hidden="true" tabindex="-1"></a>p_masc_role</span>
-<span id="cb20-265"><a href="#cb20-265" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-266"><a href="#cb20-266" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-269"><a href="#cb20-269" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-270"><a href="#cb20-270" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-masc-dim-role</span></span>
-<span id="cb20-271"><a href="#cb20-271" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "MASC affective and cognitive ToM accuracy by role, faceted by game (columns) and dimension (rows)."</span></span>
-<span id="cb20-272"><a href="#cb20-272" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
-<span id="cb20-273"><a href="#cb20-273" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 7</span></span>
-<span id="cb20-274"><a href="#cb20-274" aria-hidden="true" tabindex="-1"></a>p_masc_dim_role</span>
-<span id="cb20-275"><a href="#cb20-275" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-276"><a href="#cb20-276" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-277"><a href="#cb20-277" aria-hidden="true" tabindex="-1"></a><span class="fu">### OLS with demographic controls</span></span>
-<span id="cb20-278"><a href="#cb20-278" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-281"><a href="#cb20-281" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-282"><a href="#cb20-282" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-ols-masc</span></span>
-<span id="cb20-283"><a href="#cb20-283" aria-hidden="true" tabindex="-1"></a>gt_ols_masc</span>
-<span id="cb20-284"><a href="#cb20-284" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-285"><a href="#cb20-285" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-288"><a href="#cb20-288" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-289"><a href="#cb20-289" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-forest-masc8</span></span>
-<span id="cb20-290"><a href="#cb20-290" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Forest plot: OLS β with 95% CI for MASC outcomes (game + gender + role). Dashed line = 0."</span></span>
-<span id="cb20-291"><a href="#cb20-291" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 9</span></span>
-<span id="cb20-292"><a href="#cb20-292" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 6</span></span>
-<span id="cb20-293"><a href="#cb20-293" aria-hidden="true" tabindex="-1"></a>p_forest_masc8</span>
-<span id="cb20-294"><a href="#cb20-294" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-295"><a href="#cb20-295" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-296"><a href="#cb20-296" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
-<span id="cb20-297"><a href="#cb20-297" aria-hidden="true" tabindex="-1"></a>**Interpretation.** Game coefficients represent the conditional effect of game assignment given equal gender and role composition. A game effect that is significant unconditionally (Kruskal-Wallis) but non-significant here suggests partial confounding by demographics.</span>
-<span id="cb20-298"><a href="#cb20-298" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb20-299"><a href="#cb20-299" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-300"><a href="#cb20-300" aria-hidden="true" tabindex="-1"></a><span class="fu">## Response times</span></span>
-<span id="cb20-301"><a href="#cb20-301" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-302"><a href="#cb20-302" aria-hidden="true" tabindex="-1"></a><span class="fu">### MASC response times by dimension</span></span>
-<span id="cb20-303"><a href="#cb20-303" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-306"><a href="#cb20-306" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-307"><a href="#cb20-307" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-resp-times</span></span>
-<span id="cb20-308"><a href="#cb20-308" aria-hidden="true" tabindex="-1"></a>tab_resp_times</span>
-<span id="cb20-309"><a href="#cb20-309" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-310"><a href="#cb20-310" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-311"><a href="#cb20-311" aria-hidden="true" tabindex="-1"></a><span class="fu">### Speed–accuracy trade-off</span></span>
-<span id="cb20-312"><a href="#cb20-312" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-315"><a href="#cb20-315" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-316"><a href="#cb20-316" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-masc-rt-violin</span></span>
-<span id="cb20-317"><a href="#cb20-317" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Distribution of MASC response times by dimension (overall / affective / cognitive) across games. Faster response times may reflect overconfidence or heuristic use; slower times suggest deliberative mentalising."</span></span>
-<span id="cb20-318"><a href="#cb20-318" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 9</span></span>
-<span id="cb20-319"><a href="#cb20-319" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb20-320"><a href="#cb20-320" aria-hidden="true" tabindex="-1"></a>p_masc_rt</span>
-<span id="cb20-321"><a href="#cb20-321" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-322"><a href="#cb20-322" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-325"><a href="#cb20-325" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-326"><a href="#cb20-326" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-masc-speed-accuracy</span></span>
-<span id="cb20-327"><a href="#cb20-327" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Average MASC response time vs overall ToM accuracy. OLS line fitted on pooled sample; annotation reports β, R², p-value."</span></span>
-<span id="cb20-328"><a href="#cb20-328" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 7</span></span>
-<span id="cb20-329"><a href="#cb20-329" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb20-330"><a href="#cb20-330" aria-hidden="true" tabindex="-1"></a>p_masc_speed_accuracy</span>
-<span id="cb20-331"><a href="#cb20-331" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-332"><a href="#cb20-332" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-333"><a href="#cb20-333" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
-<span id="cb20-334"><a href="#cb20-334" aria-hidden="true" tabindex="-1"></a>**Speed–accuracy trade-off in ToM.** If participants who respond faster are less accurate, this suggests a speed–accuracy trade-off: quick responses may rely on superficial heuristics rather than genuine mentalising. A near-zero correlation indicates speed and accuracy are independent.</span>
-<span id="cb20-335"><a href="#cb20-335" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb20-336"><a href="#cb20-336" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-337"><a href="#cb20-337" aria-hidden="true" tabindex="-1"></a><span class="fu">## Preliminary interpretation</span></span>
-<span id="cb20-338"><a href="#cb20-338" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-341"><a href="#cb20-341" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb20-342"><a href="#cb20-342" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb20-343"><a href="#cb20-343" aria-hidden="true" tabindex="-1"></a>med_tom  <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">median</span>(df<span class="sc">$</span>MASC_ToM_score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">1</span>)</span>
-<span id="cb20-344"><a href="#cb20-344" aria-hidden="true" tabindex="-1"></a>iqr_tom  <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">IQR</span>(df<span class="sc">$</span>MASC_ToM_score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">1</span>)</span>
-<span id="cb20-345"><a href="#cb20-345" aria-hidden="true" tabindex="-1"></a>med_aff  <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">median</span>(df<span class="sc">$</span>MASC_affective_perc_score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">3</span>)</span>
-<span id="cb20-346"><a href="#cb20-346" aria-hidden="true" tabindex="-1"></a>med_cog  <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">median</span>(df<span class="sc">$</span>MASC_cognitive_perc_score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">3</span>)</span>
-<span id="cb20-347"><a href="#cb20-347" aria-hidden="true" tabindex="-1"></a>wil_p    <span class="ot">&lt;-</span> <span class="fu">signif</span>(wilcox_res<span class="sc">$</span>p.value, <span class="dv">2</span>)</span>
-<span id="cb20-348"><a href="#cb20-348" aria-hidden="true" tabindex="-1"></a>wil_es   <span class="ot">&lt;-</span> <span class="fu">round</span>(wilcox_es<span class="sc">$</span>effsize, <span class="dv">2</span>)</span>
-<span id="cb20-349"><a href="#cb20-349" aria-hidden="true" tabindex="-1"></a>wil_mag  <span class="ot">&lt;-</span> <span class="fu">as.character</span>(wilcox_es<span class="sc">$</span>magnitude)</span>
-<span id="cb20-350"><a href="#cb20-350" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb20-351"><a href="#cb20-351" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-352"><a href="#cb20-352" aria-hidden="true" tabindex="-1"></a>The sample shows a median MASC ToM score of **`r med_tom`** (IQR = <span class="in">`r iqr_tom`</span>) out of 40 items, consistent with adequate mentalising ability in a non-clinical adult population. The affective component (median <span class="in">`r med_aff*100`</span>%) and the cognitive component (median <span class="in">`r med_cog*100`</span>%) are compared within individuals: the Wilcoxon signed-rank test yields p = <span class="in">`r wil_p`</span>, with a <span class="in">`r wil_mag`</span> effect size (r = <span class="in">`r wil_es`</span>), suggesting <span class="in">`r if(wil_p &lt; 0.05) "a statistically significant" else "no significant"`</span> difference between the two ToM dimensions at the sample level.</span>
-<span id="cb20-353"><a href="#cb20-353" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-354"><a href="#cb20-354" aria-hidden="true" tabindex="-1"></a>Differences in MASC profiles across games are informative to the extent that randomisation was imperfect or that participant sorting occurred. Any significant Kruskal-Wallis effects will be noted as potential covariates in the inferential sections.</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "MASC (ToM)"</span></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="an">subtitle:</span><span class="co"> "Movie for the Assessment of Social Cognition · GTEMO Experiment"</span></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span><span class="co"> "Eric Guerci"</span></span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> today</span></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a><span class="co">    theme: flatly</span></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a><span class="co">    toc: true</span></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="co">    toc-depth: 3</span></span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a><span class="co">    toc-title: "Contents"</span></span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a><span class="co">    number-sections: true</span></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a><span class="co">    code-fold: true</span></span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a><span class="co">    code-summary: "Show code"</span></span>
+<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a><span class="co">    code-tools: true</span></span>
+<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a><span class="co">    fig-width: 10</span></span>
+<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a><span class="co">    fig-height: 6</span></span>
+<span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a><span class="co">    fig-dpi: 150</span></span>
+<span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a><span class="co">    smooth-scroll: true</span></span>
+<span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a><span class="an">execute:</span></span>
+<span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a><span class="co">  echo: true</span></span>
+<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a><span class="co">  warning: false</span></span>
+<span id="cb17-23"><a href="#cb17-23" aria-hidden="true" tabindex="-1"></a><span class="co">  message: false</span></span>
+<span id="cb17-24"><a href="#cb17-24" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-26"><a href="#cb17-26" aria-hidden="true" tabindex="-1"></a><span class="in">```{r setup}</span></span>
+<span id="cb17-27"><a href="#cb17-27" aria-hidden="true" tabindex="-1"></a><span class="co">#| include: false</span></span>
+<span id="cb17-28"><a href="#cb17-28" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb17-29"><a href="#cb17-29" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(gtsummary)</span>
+<span id="cb17-30"><a href="#cb17-30" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(gt)</span>
+<span id="cb17-31"><a href="#cb17-31" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb17-32"><a href="#cb17-32" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb17-33"><a href="#cb17-33" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(scales)</span>
+<span id="cb17-34"><a href="#cb17-34" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(rstatix)</span>
+<span id="cb17-35"><a href="#cb17-35" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(skimr)</span>
+<span id="cb17-36"><a href="#cb17-36" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psych)</span>
+<span id="cb17-37"><a href="#cb17-37" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-38"><a href="#cb17-38" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"../../../data/df_individual_all.csv"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb17-39"><a href="#cb17-39" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb17-40"><a href="#cb17-40" aria-hidden="true" tabindex="-1"></a>    <span class="at">game_id =</span> <span class="fu">factor</span>(game_id, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"BS"</span>,<span class="st">"MP"</span>,<span class="st">"PD"</span>,<span class="st">"SH"</span>)),</span>
+<span id="cb17-41"><a href="#cb17-41" aria-hidden="true" tabindex="-1"></a>    <span class="at">gender  =</span> <span class="fu">factor</span>(gender_dummy, <span class="at">levels =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>), <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Male"</span>, <span class="st">"Female"</span>)),</span>
+<span id="cb17-42"><a href="#cb17-42" aria-hidden="true" tabindex="-1"></a>    <span class="at">role    =</span> <span class="fu">factor</span>(SINFO_role,   <span class="at">levels =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>), <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"P1 (LEEN)"</span>, <span class="st">"P2 (CoCoLab)"</span>))</span>
+<span id="cb17-43"><a href="#cb17-43" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb17-44"><a href="#cb17-44" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-45"><a href="#cb17-45" aria-hidden="true" tabindex="-1"></a>col_game <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"BS"</span> <span class="ot">=</span> <span class="st">"#4C72B0"</span>, <span class="st">"MP"</span> <span class="ot">=</span> <span class="st">"#DD8452"</span>,</span>
+<span id="cb17-46"><a href="#cb17-46" aria-hidden="true" tabindex="-1"></a>              <span class="st">"PD"</span> <span class="ot">=</span> <span class="st">"#55A868"</span>, <span class="st">"SH"</span> <span class="ot">=</span> <span class="st">"#C44E52"</span>)</span>
+<span id="cb17-47"><a href="#cb17-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-48"><a href="#cb17-48" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">"code.R"</span>)</span>
+<span id="cb17-49"><a href="#cb17-49" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-50"><a href="#cb17-50" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-51"><a href="#cb17-51" aria-hidden="true" tabindex="-1"></a><span class="fu">## Background</span></span>
+<span id="cb17-52"><a href="#cb17-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-53"><a href="#cb17-53" aria-hidden="true" tabindex="-1"></a>**Theory of Mind (ToM)** is the ability to attribute mental states — beliefs, intentions, desires, emotions — to others and to understand that these may differ from one's own. It is a core dimension of social cognition and underlies strategic behaviour in interactive settings: anticipating what others know, want, and believe is a prerequisite for effective communication, negotiation, and cooperation.</span>
+<span id="cb17-54"><a href="#cb17-54" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-55"><a href="#cb17-55" aria-hidden="true" tabindex="-1"></a>The **Movie for the Assessment of Social Cognition (MASC)** is a validated film-based instrument developed by Dziobek et al. (2006). Participants watch short video clips of social interactions and answer multiple-choice questions about the characters' thoughts and feelings. The MASC is designed to capture *ecological* ToM by embedding mental-state inference in naturalistic, dynamic social scenes — closer to real-world interaction than classic vignette-based tasks.</span>
+<span id="cb17-56"><a href="#cb17-56" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-57"><a href="#cb17-57" aria-hidden="true" tabindex="-1"></a>The instrument yields five scores:</span>
+<span id="cb17-58"><a href="#cb17-58" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-59"><a href="#cb17-59" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Variable <span class="pp">|</span> Description <span class="pp">|</span> Scale <span class="pp">|</span></span>
+<span id="cb17-60"><a href="#cb17-60" aria-hidden="true" tabindex="-1"></a><span class="pp">|----------|-------------|-------|</span></span>
+<span id="cb17-61"><a href="#cb17-61" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_ToM_score`</span> <span class="pp">|</span> Total correct ToM responses <span class="pp">|</span> 0 – 45 <span class="pp">|</span></span>
+<span id="cb17-62"><a href="#cb17-62" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_dimToM_score`</span> <span class="pp">|</span> *Diminishing* errors — under-mentalising <span class="pp">|</span> 0 – 45 <span class="pp">|</span></span>
+<span id="cb17-63"><a href="#cb17-63" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_excToM_score`</span> <span class="pp">|</span> *Exceeding* errors — over-mentalising <span class="pp">|</span> 0 – 45 <span class="pp">|</span></span>
+<span id="cb17-64"><a href="#cb17-64" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_noToM_score`</span> <span class="pp">|</span> *No ToM* errors — no mental-state attribution <span class="pp">|</span> 0 – 45 <span class="pp">|</span></span>
+<span id="cb17-65"><a href="#cb17-65" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`MASC_attention_score`</span> <span class="pp">|</span> Correct attention-check items (control) <span class="pp">|</span> 0 – 6 <span class="pp">|</span></span>
+<span id="cb17-66"><a href="#cb17-66" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-67"><a href="#cb17-67" aria-hidden="true" tabindex="-1"></a>Items are further classified as **affective** (emotion inference, 17 items) or **cognitive** (belief/intention inference, 28 items), yielding two proportion scores (<span class="in">`MASC_affective_perc_score`</span>, <span class="in">`MASC_cognitive_perc_score`</span>) that allow dissociation of the two ToM components.</span>
+<span id="cb17-68"><a href="#cb17-68" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-69"><a href="#cb17-69" aria-hidden="true" tabindex="-1"></a><span class="fu">## Data overview</span></span>
+<span id="cb17-70"><a href="#cb17-70" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-73"><a href="#cb17-73" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-74"><a href="#cb17-74" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: masc-overview</span></span>
+<span id="cb17-75"><a href="#cb17-75" aria-hidden="true" tabindex="-1"></a><span class="co">#| tbl-cap: "Descriptive skim of MASC variables including the attention control score."</span></span>
+<span id="cb17-76"><a href="#cb17-76" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
+<span id="cb17-77"><a href="#cb17-77" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(game_id,</span>
+<span id="cb17-78"><a href="#cb17-78" aria-hidden="true" tabindex="-1"></a>         MASC_ToM_score, MASC_dimToM_score, MASC_excToM_score,</span>
+<span id="cb17-79"><a href="#cb17-79" aria-hidden="true" tabindex="-1"></a>         MASC_noToM_score, MASC_attention_score,</span>
+<span id="cb17-80"><a href="#cb17-80" aria-hidden="true" tabindex="-1"></a>         MASC_affective_perc_score, MASC_cognitive_perc_score) <span class="sc">|&gt;</span></span>
+<span id="cb17-81"><a href="#cb17-81" aria-hidden="true" tabindex="-1"></a>  <span class="fu">skim</span>()</span>
+<span id="cb17-82"><a href="#cb17-82" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-83"><a href="#cb17-83" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-84"><a href="#cb17-84" aria-hidden="true" tabindex="-1"></a><span class="fu">## Descriptive statistics by game</span></span>
+<span id="cb17-85"><a href="#cb17-85" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-88"><a href="#cb17-88" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-89"><a href="#cb17-89" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-masc</span></span>
+<span id="cb17-90"><a href="#cb17-90" aria-hidden="true" tabindex="-1"></a>tab_masc</span>
+<span id="cb17-91"><a href="#cb17-91" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-92"><a href="#cb17-92" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-93"><a href="#cb17-93" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
+<span id="cb17-94"><a href="#cb17-94" aria-hidden="true" tabindex="-1"></a>Statistics are median (Q1, Q3). The Kruskal-Wallis test checks whether distributions differ across the 4 games; η² quantifies the effect size (small ≥ 0.01, medium ≥ 0.06, large ≥ 0.14). A significant p indicates heterogeneity in ToM profiles across games — relevant for interpreting group-level strategic differences in the behaviour sections.</span>
+<span id="cb17-95"><a href="#cb17-95" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb17-96"><a href="#cb17-96" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-97"><a href="#cb17-97" aria-hidden="true" tabindex="-1"></a><span class="fu">## Affective vs cognitive ToM</span></span>
+<span id="cb17-98"><a href="#cb17-98" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-99"><a href="#cb17-99" aria-hidden="true" tabindex="-1"></a><span class="fu">### Sample-level summary</span></span>
+<span id="cb17-100"><a href="#cb17-100" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-103"><a href="#cb17-103" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-104"><a href="#cb17-104" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: aff-cog-summary</span></span>
+<span id="cb17-105"><a href="#cb17-105" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
+<span id="cb17-106"><a href="#cb17-106" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="st">`</span><span class="at">Affective ToM</span><span class="st">`</span> <span class="ot">=</span> MASC_affective_perc_score,</span>
+<span id="cb17-107"><a href="#cb17-107" aria-hidden="true" tabindex="-1"></a>         <span class="st">`</span><span class="at">Cognitive ToM</span><span class="st">`</span> <span class="ot">=</span> MASC_cognitive_perc_score) <span class="sc">|&gt;</span></span>
+<span id="cb17-108"><a href="#cb17-108" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(<span class="fu">everything</span>(), <span class="at">names_to =</span> <span class="st">"Dimension"</span>, <span class="at">values_to =</span> <span class="st">"score"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb17-109"><a href="#cb17-109" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(Dimension) <span class="sc">|&gt;</span></span>
+<span id="cb17-110"><a href="#cb17-110" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb17-111"><a href="#cb17-111" aria-hidden="true" tabindex="-1"></a>    <span class="at">Median =</span> <span class="fu">median</span>(score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb17-112"><a href="#cb17-112" aria-hidden="true" tabindex="-1"></a>    <span class="at">Q1     =</span> <span class="fu">quantile</span>(score, <span class="fl">0.25</span>, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb17-113"><a href="#cb17-113" aria-hidden="true" tabindex="-1"></a>    <span class="at">Q3     =</span> <span class="fu">quantile</span>(score, <span class="fl">0.75</span>, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb17-114"><a href="#cb17-114" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
+<span id="cb17-115"><a href="#cb17-115" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb17-116"><a href="#cb17-116" aria-hidden="true" tabindex="-1"></a>  <span class="fu">gt</span>() <span class="sc">|&gt;</span></span>
+<span id="cb17-117"><a href="#cb17-117" aria-hidden="true" tabindex="-1"></a>  <span class="fu">fmt_number</span>(<span class="at">columns =</span> <span class="fu">c</span>(Median, Q1, Q3), <span class="at">decimals =</span> <span class="dv">3</span>) <span class="sc">|&gt;</span></span>
+<span id="cb17-118"><a href="#cb17-118" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_header</span>(<span class="at">title =</span> <span class="st">"Affective vs Cognitive ToM: sample-level summary (median, IQR)"</span>)</span>
+<span id="cb17-119"><a href="#cb17-119" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-120"><a href="#cb17-120" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-121"><a href="#cb17-121" aria-hidden="true" tabindex="-1"></a>The following tests whether affective and cognitive ToM accuracy differ within individuals (paired Wilcoxon signed-rank, as scores are bounded proportions).</span>
+<span id="cb17-122"><a href="#cb17-122" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-125"><a href="#cb17-125" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-126"><a href="#cb17-126" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: aff-cog-test</span></span>
+<span id="cb17-127"><a href="#cb17-127" aria-hidden="true" tabindex="-1"></a><span class="fu">tibble</span>(</span>
+<span id="cb17-128"><a href="#cb17-128" aria-hidden="true" tabindex="-1"></a>  <span class="at">Statistic      =</span> <span class="fu">c</span>(<span class="st">"V (Wilcoxon)"</span>, <span class="st">"p-value"</span>, <span class="st">"Pseudo-median diff. (H-L)"</span>,</span>
+<span id="cb17-129"><a href="#cb17-129" aria-hidden="true" tabindex="-1"></a>                     <span class="st">"95% CI lower"</span>, <span class="st">"95% CI upper"</span>,</span>
+<span id="cb17-130"><a href="#cb17-130" aria-hidden="true" tabindex="-1"></a>                     <span class="st">"Effect size r"</span>, <span class="st">"Magnitude"</span>),</span>
+<span id="cb17-131"><a href="#cb17-131" aria-hidden="true" tabindex="-1"></a>  <span class="at">Value          =</span> <span class="fu">c</span>(</span>
+<span id="cb17-132"><a href="#cb17-132" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_res<span class="sc">$</span>statistic,  <span class="dv">1</span>),</span>
+<span id="cb17-133"><a href="#cb17-133" aria-hidden="true" tabindex="-1"></a>    <span class="fu">signif</span>(wilcox_res<span class="sc">$</span>p.value,   <span class="dv">3</span>),</span>
+<span id="cb17-134"><a href="#cb17-134" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_res<span class="sc">$</span>estimate,   <span class="dv">4</span>),</span>
+<span id="cb17-135"><a href="#cb17-135" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_res<span class="sc">$</span>conf.int[<span class="dv">1</span>],<span class="dv">4</span>),</span>
+<span id="cb17-136"><a href="#cb17-136" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_res<span class="sc">$</span>conf.int[<span class="dv">2</span>],<span class="dv">4</span>),</span>
+<span id="cb17-137"><a href="#cb17-137" aria-hidden="true" tabindex="-1"></a>    <span class="fu">round</span>(wilcox_es<span class="sc">$</span>effsize,     <span class="dv">3</span>),</span>
+<span id="cb17-138"><a href="#cb17-138" aria-hidden="true" tabindex="-1"></a>    <span class="fu">as.character</span>(wilcox_es<span class="sc">$</span>magnitude)</span>
+<span id="cb17-139"><a href="#cb17-139" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb17-140"><a href="#cb17-140" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb17-141"><a href="#cb17-141" aria-hidden="true" tabindex="-1"></a>  <span class="fu">gt</span>() <span class="sc">|&gt;</span></span>
+<span id="cb17-142"><a href="#cb17-142" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_header</span>(</span>
+<span id="cb17-143"><a href="#cb17-143" aria-hidden="true" tabindex="-1"></a>    <span class="at">title    =</span> <span class="st">"Wilcoxon signed-rank: Affective vs Cognitive ToM"</span>,</span>
+<span id="cb17-144"><a href="#cb17-144" aria-hidden="true" tabindex="-1"></a>    <span class="at">subtitle =</span> <span class="st">"Pseudo-median difference = Hodges-Lehmann estimator (Affective \u2212 Cognitive)"</span></span>
+<span id="cb17-145"><a href="#cb17-145" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb17-146"><a href="#cb17-146" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_style</span>(<span class="at">style =</span> <span class="fu">cell_text</span>(<span class="at">weight =</span> <span class="st">"bold"</span>),</span>
+<span id="cb17-147"><a href="#cb17-147" aria-hidden="true" tabindex="-1"></a>            <span class="at">locations =</span> <span class="fu">cells_column_labels</span>())</span>
+<span id="cb17-148"><a href="#cb17-148" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-149"><a href="#cb17-149" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-150"><a href="#cb17-150" aria-hidden="true" tabindex="-1"></a><span class="fu">## Figures</span></span>
+<span id="cb17-151"><a href="#cb17-151" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-152"><a href="#cb17-152" aria-hidden="true" tabindex="-1"></a><span class="fu">### Response type distribution</span></span>
+<span id="cb17-153"><a href="#cb17-153" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-156"><a href="#cb17-156" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-157"><a href="#cb17-157" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-stacked</span></span>
+<span id="cb17-158"><a href="#cb17-158" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Average proportion of the 4 MASC response types per experimental condition. Correct responses dominate; diminishing (under-mentalising) is the most frequent error type, consistent with non-clinical samples."</span></span>
+<span id="cb17-159"><a href="#cb17-159" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
+<span id="cb17-160"><a href="#cb17-160" aria-hidden="true" tabindex="-1"></a>p_stacked</span>
+<span id="cb17-161"><a href="#cb17-161" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-162"><a href="#cb17-162" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-163"><a href="#cb17-163" aria-hidden="true" tabindex="-1"></a><span class="fu">### ToM score distribution by game</span></span>
+<span id="cb17-164"><a href="#cb17-164" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-167"><a href="#cb17-167" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-168"><a href="#cb17-168" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-violin-tom</span></span>
+<span id="cb17-169"><a href="#cb17-169" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Distribution of total correct ToM score (0–45) by experimental condition."</span></span>
+<span id="cb17-170"><a href="#cb17-170" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
+<span id="cb17-171"><a href="#cb17-171" aria-hidden="true" tabindex="-1"></a>p_violin_tom</span>
+<span id="cb17-172"><a href="#cb17-172" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-173"><a href="#cb17-173" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-174"><a href="#cb17-174" aria-hidden="true" tabindex="-1"></a><span class="fu">### MASC dimensions heatmap</span></span>
+<span id="cb17-175"><a href="#cb17-175" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-178"><a href="#cb17-178" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-179"><a href="#cb17-179" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-heatmap</span></span>
+<span id="cb17-180"><a href="#cb17-180" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Within-variable standardised means (z-scores) across games — colour encodes relative position within each dimension. Cell labels show raw means; Affective (%) and Cognitive (%) labels are multiplied ×100 for readability."</span></span>
+<span id="cb17-181"><a href="#cb17-181" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
+<span id="cb17-182"><a href="#cb17-182" aria-hidden="true" tabindex="-1"></a>p_heat_masc</span>
+<span id="cb17-183"><a href="#cb17-183" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-184"><a href="#cb17-184" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-185"><a href="#cb17-185" aria-hidden="true" tabindex="-1"></a><span class="fu">### Affective vs Cognitive ToM by game</span></span>
+<span id="cb17-186"><a href="#cb17-186" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-189"><a href="#cb17-189" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-190"><a href="#cb17-190" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-aff-cog</span></span>
+<span id="cb17-191"><a href="#cb17-191" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Distributions of affective and cognitive ToM accuracy by experimental condition. Accuracy displayed as proportion (0–1). Subtitles report Kruskal-Wallis tests (η²) across the 4 game conditions separately for each ToM dimension."</span></span>
+<span id="cb17-192"><a href="#cb17-192" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
+<span id="cb17-193"><a href="#cb17-193" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 4</span></span>
+<span id="cb17-194"><a href="#cb17-194" aria-hidden="true" tabindex="-1"></a>p_aff_cog</span>
+<span id="cb17-195"><a href="#cb17-195" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-196"><a href="#cb17-196" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-197"><a href="#cb17-197" aria-hidden="true" tabindex="-1"></a><span class="fu">### Cognitive vs affective ToM scatter (pooled sample)</span></span>
+<span id="cb17-198"><a href="#cb17-198" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-201"><a href="#cb17-201" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-202"><a href="#cb17-202" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-scatter</span></span>
+<span id="cb17-203"><a href="#cb17-203" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Pooled scatter of cognitive vs affective ToM accuracy with a single OLS regression line (grey). The top-left label reports β, R², and significance. Points coloured by game."</span></span>
+<span id="cb17-204"><a href="#cb17-204" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 7</span></span>
+<span id="cb17-205"><a href="#cb17-205" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
+<span id="cb17-206"><a href="#cb17-206" aria-hidden="true" tabindex="-1"></a>p_scatter</span>
+<span id="cb17-207"><a href="#cb17-207" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-208"><a href="#cb17-208" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-209"><a href="#cb17-209" aria-hidden="true" tabindex="-1"></a><span class="fu">### Attention control vs ToM scores</span></span>
+<span id="cb17-210"><a href="#cb17-210" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-211"><a href="#cb17-211" aria-hidden="true" tabindex="-1"></a>The MASC includes attention-check items that do not require mental-state inference. Correlating the attention score with ToM scores helps assess whether performance differences are driven by general task engagement rather than ToM ability per se.</span>
+<span id="cb17-212"><a href="#cb17-212" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-215"><a href="#cb17-215" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-216"><a href="#cb17-216" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-attention</span></span>
+<span id="cb17-217"><a href="#cb17-217" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Scatter plots of the MASC attention-check score against overall ToM score (left), affective ToM accuracy (centre), and cognitive ToM accuracy (right). OLS line with 95% CI; annotation reports β, R², p-value. Points coloured by game."</span></span>
+<span id="cb17-218"><a href="#cb17-218" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 13</span></span>
+<span id="cb17-219"><a href="#cb17-219" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 4</span></span>
+<span id="cb17-220"><a href="#cb17-220" aria-hidden="true" tabindex="-1"></a>p_attention_panel</span>
+<span id="cb17-221"><a href="#cb17-221" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-222"><a href="#cb17-222" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-223"><a href="#cb17-223" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
+<span id="cb17-224"><a href="#cb17-224" aria-hidden="true" tabindex="-1"></a>A strong positive association between attention score and ToM scores would indicate that overall task engagement (rather than ToM specifically) drives performance. A weak or absent association is more consistent with ToM scores reflecting the construct of interest.</span>
+<span id="cb17-225"><a href="#cb17-225" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb17-226"><a href="#cb17-226" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-227"><a href="#cb17-227" aria-hidden="true" tabindex="-1"></a><span class="fu">## Conditioning on gender and role</span></span>
+<span id="cb17-228"><a href="#cb17-228" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-229"><a href="#cb17-229" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
+<span id="cb17-230"><a href="#cb17-230" aria-hidden="true" tabindex="-1"></a>Distributions stratified by gender and role, followed by OLS models with game, gender, and role entered simultaneously. Reference category: game = BS, gender = Male, role = P1 (LEEN).</span>
+<span id="cb17-231"><a href="#cb17-231" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb17-232"><a href="#cb17-232" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-233"><a href="#cb17-233" aria-hidden="true" tabindex="-1"></a><span class="fu">### MASC by gender and role (pooled)</span></span>
+<span id="cb17-234"><a href="#cb17-234" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-237"><a href="#cb17-237" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-238"><a href="#cb17-238" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-masc-cond-pooled</span></span>
+<span id="cb17-239"><a href="#cb17-239" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "MASC overall ToM score by gender (left) and experimental role (right), pooled across game conditions. Mann-Whitney U test with rank-biserial r effect size."</span></span>
+<span id="cb17-240"><a href="#cb17-240" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 10</span></span>
+<span id="cb17-241"><a href="#cb17-241" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
+<span id="cb17-242"><a href="#cb17-242" aria-hidden="true" tabindex="-1"></a>p_masc_cond_pooled</span>
+<span id="cb17-243"><a href="#cb17-243" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-244"><a href="#cb17-244" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-245"><a href="#cb17-245" aria-hidden="true" tabindex="-1"></a><span class="fu">### OLS with demographic controls</span></span>
+<span id="cb17-246"><a href="#cb17-246" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-249"><a href="#cb17-249" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-250"><a href="#cb17-250" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-ols-masc</span></span>
+<span id="cb17-251"><a href="#cb17-251" aria-hidden="true" tabindex="-1"></a>gt_ols_masc</span>
+<span id="cb17-252"><a href="#cb17-252" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-253"><a href="#cb17-253" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-256"><a href="#cb17-256" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-257"><a href="#cb17-257" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-forest-masc8</span></span>
+<span id="cb17-258"><a href="#cb17-258" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Forest plot: OLS β with 95% CI for MASC outcomes (game + gender + role). Top panel: Overall ToM (0–45 scale); bottom panel: Affective ToM and Cognitive ToM overlaid (both proportion scale, 0–1). Free x-axis per panel. Dashed line = 0."</span></span>
+<span id="cb17-259"><a href="#cb17-259" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 9</span></span>
+<span id="cb17-260"><a href="#cb17-260" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 8</span></span>
+<span id="cb17-261"><a href="#cb17-261" aria-hidden="true" tabindex="-1"></a>p_forest_masc8</span>
+<span id="cb17-262"><a href="#cb17-262" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-263"><a href="#cb17-263" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-264"><a href="#cb17-264" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
+<span id="cb17-265"><a href="#cb17-265" aria-hidden="true" tabindex="-1"></a>**Interpretation.** Game coefficients represent the conditional effect of game assignment given equal gender and role composition. A game effect that is significant unconditionally (Kruskal-Wallis) but non-significant here suggests partial confounding by demographics.</span>
+<span id="cb17-266"><a href="#cb17-266" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb17-267"><a href="#cb17-267" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-268"><a href="#cb17-268" aria-hidden="true" tabindex="-1"></a><span class="fu">## Response times</span></span>
+<span id="cb17-269"><a href="#cb17-269" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-270"><a href="#cb17-270" aria-hidden="true" tabindex="-1"></a><span class="fu">### MASC response times by dimension</span></span>
+<span id="cb17-271"><a href="#cb17-271" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-274"><a href="#cb17-274" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-275"><a href="#cb17-275" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: tab-resp-times</span></span>
+<span id="cb17-276"><a href="#cb17-276" aria-hidden="true" tabindex="-1"></a>tab_resp_times</span>
+<span id="cb17-277"><a href="#cb17-277" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-278"><a href="#cb17-278" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-279"><a href="#cb17-279" aria-hidden="true" tabindex="-1"></a><span class="fu">### Speed–accuracy trade-off</span></span>
+<span id="cb17-280"><a href="#cb17-280" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-283"><a href="#cb17-283" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-284"><a href="#cb17-284" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-masc-rt-violin</span></span>
+<span id="cb17-285"><a href="#cb17-285" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Distribution of MASC response times by dimension (overall / affective / cognitive) across games. Faster response times may reflect overconfidence or heuristic use; slower times suggest deliberative mentalising."</span></span>
+<span id="cb17-286"><a href="#cb17-286" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 9</span></span>
+<span id="cb17-287"><a href="#cb17-287" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
+<span id="cb17-288"><a href="#cb17-288" aria-hidden="true" tabindex="-1"></a>p_masc_rt</span>
+<span id="cb17-289"><a href="#cb17-289" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-290"><a href="#cb17-290" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-293"><a href="#cb17-293" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-294"><a href="#cb17-294" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-masc-rt-cond</span></span>
+<span id="cb17-295"><a href="#cb17-295" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "MASC average response times (Overall / Affective / Cognitive) by gender (top) and experimental role (bottom), pooled across game conditions. Mann-Whitney U test with rank-biserial r annotated per facet."</span></span>
+<span id="cb17-296"><a href="#cb17-296" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 11</span></span>
+<span id="cb17-297"><a href="#cb17-297" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 9</span></span>
+<span id="cb17-298"><a href="#cb17-298" aria-hidden="true" tabindex="-1"></a>p_masc_rt_cond</span>
+<span id="cb17-299"><a href="#cb17-299" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-300"><a href="#cb17-300" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-301"><a href="#cb17-301" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
+<span id="cb17-302"><a href="#cb17-302" aria-hidden="true" tabindex="-1"></a>**Response time differences by gender and role.** A significant Mann-Whitney result would indicate that one group responds systematically faster or slower across MASC dimensions — potentially reflecting differences in deliberative mentalising strategies, not just accuracy. Results should be interpreted alongside the ToM score conditioning (see § Conditioning on gender and role).</span>
+<span id="cb17-303"><a href="#cb17-303" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb17-304"><a href="#cb17-304" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-305"><a href="#cb17-305" aria-hidden="true" tabindex="-1"></a><span class="fu">## Preliminary interpretation</span></span>
+<span id="cb17-306"><a href="#cb17-306" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-309"><a href="#cb17-309" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb17-310"><a href="#cb17-310" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
+<span id="cb17-311"><a href="#cb17-311" aria-hidden="true" tabindex="-1"></a>med_tom  <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">median</span>(df<span class="sc">$</span>MASC_ToM_score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">1</span>)</span>
+<span id="cb17-312"><a href="#cb17-312" aria-hidden="true" tabindex="-1"></a>iqr_tom  <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">IQR</span>(df<span class="sc">$</span>MASC_ToM_score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">1</span>)</span>
+<span id="cb17-313"><a href="#cb17-313" aria-hidden="true" tabindex="-1"></a>med_aff  <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">median</span>(df<span class="sc">$</span>MASC_affective_perc_score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">3</span>)</span>
+<span id="cb17-314"><a href="#cb17-314" aria-hidden="true" tabindex="-1"></a>med_cog  <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">median</span>(df<span class="sc">$</span>MASC_cognitive_perc_score, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">3</span>)</span>
+<span id="cb17-315"><a href="#cb17-315" aria-hidden="true" tabindex="-1"></a>wil_p    <span class="ot">&lt;-</span> <span class="fu">signif</span>(wilcox_res<span class="sc">$</span>p.value, <span class="dv">2</span>)</span>
+<span id="cb17-316"><a href="#cb17-316" aria-hidden="true" tabindex="-1"></a>wil_es   <span class="ot">&lt;-</span> <span class="fu">round</span>(wilcox_es<span class="sc">$</span>effsize, <span class="dv">2</span>)</span>
+<span id="cb17-317"><a href="#cb17-317" aria-hidden="true" tabindex="-1"></a>wil_mag  <span class="ot">&lt;-</span> <span class="fu">as.character</span>(wilcox_es<span class="sc">$</span>magnitude)</span>
+<span id="cb17-318"><a href="#cb17-318" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-319"><a href="#cb17-319" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-320"><a href="#cb17-320" aria-hidden="true" tabindex="-1"></a>The sample shows a median MASC ToM score of **`r med_tom`** (IQR = <span class="in">`r iqr_tom`</span>) out of 40 items, consistent with adequate mentalising ability in a non-clinical adult population. The affective component (median <span class="in">`r med_aff*100`</span>%) and the cognitive component (median <span class="in">`r med_cog*100`</span>%) are compared within individuals: the Wilcoxon signed-rank test yields p = <span class="in">`r wil_p`</span>, with a <span class="in">`r wil_mag`</span> effect size (r = <span class="in">`r wil_es`</span>), suggesting <span class="in">`r if(wil_p &lt; 0.05) "a statistically significant" else "no significant"`</span> difference between the two ToM dimensions at the sample level.</span>
+<span id="cb17-321"><a href="#cb17-321" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-322"><a href="#cb17-322" aria-hidden="true" tabindex="-1"></a>Differences in MASC profiles across games are informative to the extent that randomisation was imperfect or that participant sorting occurred. Any significant Kruskal-Wallis effects will be noted as potential covariates in the inferential sections.</span>
 </code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
@@ -4731,7 +4641,7 @@ Note
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Research Team · GTEMO Experiment</p>
+<p>GTEMO Experiment</p>
 <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/EricGueric/gtemo_research/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
       &nbsp;
