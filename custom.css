@@ -1,0 +1,17 @@
+/* ── Slimmer top navbar ───────────────────────────────── */
+.navbar {
+  padding-top: 3px !important;
+  padding-bottom: 3px !important;
+  min-height: unset !important;
+}
+
+.navbar .navbar-brand {
+  padding-top: 3px !important;
+  padding-bottom: 3px !important;
+  font-size: 0.92rem;
+}
+
+.navbar .nav-link {
+  padding-top: 3px !important;
+  padding-bottom: 3px !important;
+}

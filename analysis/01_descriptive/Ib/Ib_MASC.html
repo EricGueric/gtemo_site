@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Eric Guerci">
-<meta name="dcterms.date" content="2026-03-21">
+<meta name="dcterms.date" content="2026-03-22">
 
 <title>MASC (ToM) – GTEMO — Analysis</title>
 <style>
@@ -61,7 +61,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../../../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="../../../site_libs/quarto-search/fuse.min.js"></script>
@@ -108,6 +107,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <style>html{ scroll-behavior: smooth; }</style>
 
 
+<link rel="stylesheet" href="../../../custom.css">
 </head>
 
 <body class="nav-sidebar docked nav-fixed quarto-light">
@@ -244,6 +244,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">03 — Pooled Analysis</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../analysis/03_pooledAnalysis/econometric_models.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Econometric Models</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -307,7 +324,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">March 21, 2026</p>
+      <p class="date">March 22, 2026</p>
     </div>
   </div>
   
@@ -588,23 +605,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>tab_masc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="utxcwhuldf" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#utxcwhuldf table {
+<div id="suebcchfpn" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#suebcchfpn table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#utxcwhuldf thead, #utxcwhuldf tbody, #utxcwhuldf tfoot, #utxcwhuldf tr, #utxcwhuldf td, #utxcwhuldf th {
+#suebcchfpn thead, #suebcchfpn tbody, #suebcchfpn tfoot, #suebcchfpn tr, #suebcchfpn td, #suebcchfpn th {
   border-style: none;
 }
 
-#utxcwhuldf p {
+#suebcchfpn p {
   margin: 0;
   padding: 0;
 }
 
-#utxcwhuldf .gt_table {
+#suebcchfpn .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -630,12 +647,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-left-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_caption {
+#suebcchfpn .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#utxcwhuldf .gt_title {
+#suebcchfpn .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -647,7 +664,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-width: 0;
 }
 
-#utxcwhuldf .gt_subtitle {
+#suebcchfpn .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -659,7 +676,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-width: 0;
 }
 
-#utxcwhuldf .gt_heading {
+#suebcchfpn .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -671,13 +688,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_bottom_border {
+#suebcchfpn .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_col_headings {
+#suebcchfpn .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -692,7 +709,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_col_heading {
+#suebcchfpn .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -712,7 +729,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#utxcwhuldf .gt_column_spanner_outer {
+#suebcchfpn .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -724,15 +741,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 4px;
 }
 
-#utxcwhuldf .gt_column_spanner_outer:first-child {
+#suebcchfpn .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#utxcwhuldf .gt_column_spanner_outer:last-child {
+#suebcchfpn .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#utxcwhuldf .gt_column_spanner {
+#suebcchfpn .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -744,11 +761,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   width: 100%;
 }
 
-#utxcwhuldf .gt_spanner_row {
+#suebcchfpn .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#utxcwhuldf .gt_group_heading {
+#suebcchfpn .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -774,7 +791,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   text-align: left;
 }
 
-#utxcwhuldf .gt_empty_group_heading {
+#suebcchfpn .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -789,15 +806,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: middle;
 }
 
-#utxcwhuldf .gt_from_md > :first-child {
+#suebcchfpn .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#utxcwhuldf .gt_from_md > :last-child {
+#suebcchfpn .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#utxcwhuldf .gt_row {
+#suebcchfpn .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -816,7 +833,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#utxcwhuldf .gt_stub {
+#suebcchfpn .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -829,7 +846,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#utxcwhuldf .gt_stub_row_group {
+#suebcchfpn .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -843,15 +860,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: top;
 }
 
-#utxcwhuldf .gt_row_group_first td {
+#suebcchfpn .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#utxcwhuldf .gt_row_group_first th {
+#suebcchfpn .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#utxcwhuldf .gt_summary_row {
+#suebcchfpn .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -861,16 +878,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#utxcwhuldf .gt_first_summary_row {
+#suebcchfpn .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_first_summary_row.thick {
+#suebcchfpn .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#utxcwhuldf .gt_last_summary_row {
+#suebcchfpn .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -880,7 +897,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_grand_summary_row {
+#suebcchfpn .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -890,7 +907,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#utxcwhuldf .gt_first_grand_summary_row {
+#suebcchfpn .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -900,7 +917,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_last_grand_summary_row_top {
+#suebcchfpn .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -910,11 +927,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_striped {
+#suebcchfpn .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#utxcwhuldf .gt_table_body {
+#suebcchfpn .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -923,7 +940,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_footnotes {
+#suebcchfpn .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -937,7 +954,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_footnote {
+#suebcchfpn .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -946,7 +963,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#utxcwhuldf .gt_sourcenotes {
+#suebcchfpn .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -960,7 +977,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#utxcwhuldf .gt_sourcenote {
+#suebcchfpn .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -968,72 +985,72 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#utxcwhuldf .gt_left {
+#suebcchfpn .gt_left {
   text-align: left;
 }
 
-#utxcwhuldf .gt_center {
+#suebcchfpn .gt_center {
   text-align: center;
 }
 
-#utxcwhuldf .gt_right {
+#suebcchfpn .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#utxcwhuldf .gt_font_normal {
+#suebcchfpn .gt_font_normal {
   font-weight: normal;
 }
 
-#utxcwhuldf .gt_font_bold {
+#suebcchfpn .gt_font_bold {
   font-weight: bold;
 }
 
-#utxcwhuldf .gt_font_italic {
+#suebcchfpn .gt_font_italic {
   font-style: italic;
 }
 
-#utxcwhuldf .gt_super {
+#suebcchfpn .gt_super {
   font-size: 65%;
 }
 
-#utxcwhuldf .gt_footnote_marks {
+#suebcchfpn .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#utxcwhuldf .gt_asterisk {
+#suebcchfpn .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#utxcwhuldf .gt_indent_1 {
+#suebcchfpn .gt_indent_1 {
   text-indent: 5px;
 }
 
-#utxcwhuldf .gt_indent_2 {
+#suebcchfpn .gt_indent_2 {
   text-indent: 10px;
 }
 
-#utxcwhuldf .gt_indent_3 {
+#suebcchfpn .gt_indent_3 {
   text-indent: 15px;
 }
 
-#utxcwhuldf .gt_indent_4 {
+#suebcchfpn .gt_indent_4 {
   text-indent: 20px;
 }
 
-#utxcwhuldf .gt_indent_5 {
+#suebcchfpn .gt_indent_5 {
   text-indent: 25px;
 }
 
-#utxcwhuldf .katex-display {
+#suebcchfpn .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#utxcwhuldf div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#suebcchfpn div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1109,7 +1126,7 @@ N = 32<span class="gt_footnote_marks" style="white-space:nowrap;font-style:itali
 </td>
 <td class="gt_row gt_center" headers="stat_4"><br>
 </td>
-<td class="gt_row gt_center" headers="p.value">0.366</td>
+<td class="gt_row gt_center" headers="p.value">0.348</td>
 <td class="gt_row gt_center" headers="add_stat_1"><br>
 </td>
 </tr>
@@ -1209,7 +1226,7 @@ N = 32<span class="gt_footnote_marks" style="white-space:nowrap;font-style:itali
 </td>
 <td class="gt_row gt_center" headers="stat_4"><br>
 </td>
-<td class="gt_row gt_center" headers="p.value">0.925</td>
+<td class="gt_row gt_center" headers="p.value">0.919</td>
 <td class="gt_row gt_center" headers="add_stat_1"><br>
 </td>
 </tr>
@@ -1359,23 +1376,23 @@ Note
 <span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_header</span>(<span class="at">title =</span> <span class="st">"Affective vs Cognitive ToM: sample-level summary (median, IQR)"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="rcpamuonuj" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#rcpamuonuj table {
+<div id="zwnwhozzdu" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#zwnwhozzdu table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#rcpamuonuj thead, #rcpamuonuj tbody, #rcpamuonuj tfoot, #rcpamuonuj tr, #rcpamuonuj td, #rcpamuonuj th {
+#zwnwhozzdu thead, #zwnwhozzdu tbody, #zwnwhozzdu tfoot, #zwnwhozzdu tr, #zwnwhozzdu td, #zwnwhozzdu th {
   border-style: none;
 }
 
-#rcpamuonuj p {
+#zwnwhozzdu p {
   margin: 0;
   padding: 0;
 }
 
-#rcpamuonuj .gt_table {
+#zwnwhozzdu .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1401,12 +1418,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_caption {
+#zwnwhozzdu .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#rcpamuonuj .gt_title {
+#zwnwhozzdu .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1418,7 +1435,7 @@ Note
   border-bottom-width: 0;
 }
 
-#rcpamuonuj .gt_subtitle {
+#zwnwhozzdu .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1430,7 +1447,7 @@ Note
   border-top-width: 0;
 }
 
-#rcpamuonuj .gt_heading {
+#zwnwhozzdu .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1442,13 +1459,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_bottom_border {
+#zwnwhozzdu .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_col_headings {
+#zwnwhozzdu .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1463,7 +1480,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_col_heading {
+#zwnwhozzdu .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1483,7 +1500,7 @@ Note
   overflow-x: hidden;
 }
 
-#rcpamuonuj .gt_column_spanner_outer {
+#zwnwhozzdu .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1495,15 +1512,15 @@ Note
   padding-right: 4px;
 }
 
-#rcpamuonuj .gt_column_spanner_outer:first-child {
+#zwnwhozzdu .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#rcpamuonuj .gt_column_spanner_outer:last-child {
+#zwnwhozzdu .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#rcpamuonuj .gt_column_spanner {
+#zwnwhozzdu .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1515,11 +1532,11 @@ Note
   width: 100%;
 }
 
-#rcpamuonuj .gt_spanner_row {
+#zwnwhozzdu .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#rcpamuonuj .gt_group_heading {
+#zwnwhozzdu .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1545,7 +1562,7 @@ Note
   text-align: left;
 }
 
-#rcpamuonuj .gt_empty_group_heading {
+#zwnwhozzdu .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1560,15 +1577,15 @@ Note
   vertical-align: middle;
 }
 
-#rcpamuonuj .gt_from_md > :first-child {
+#zwnwhozzdu .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#rcpamuonuj .gt_from_md > :last-child {
+#zwnwhozzdu .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#rcpamuonuj .gt_row {
+#zwnwhozzdu .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1587,7 +1604,7 @@ Note
   overflow-x: hidden;
 }
 
-#rcpamuonuj .gt_stub {
+#zwnwhozzdu .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1600,7 +1617,7 @@ Note
   padding-right: 5px;
 }
 
-#rcpamuonuj .gt_stub_row_group {
+#zwnwhozzdu .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1614,15 +1631,15 @@ Note
   vertical-align: top;
 }
 
-#rcpamuonuj .gt_row_group_first td {
+#zwnwhozzdu .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#rcpamuonuj .gt_row_group_first th {
+#zwnwhozzdu .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#rcpamuonuj .gt_summary_row {
+#zwnwhozzdu .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1632,16 +1649,16 @@ Note
   padding-right: 5px;
 }
 
-#rcpamuonuj .gt_first_summary_row {
+#zwnwhozzdu .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_first_summary_row.thick {
+#zwnwhozzdu .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#rcpamuonuj .gt_last_summary_row {
+#zwnwhozzdu .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1651,7 +1668,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_grand_summary_row {
+#zwnwhozzdu .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1661,7 +1678,7 @@ Note
   padding-right: 5px;
 }
 
-#rcpamuonuj .gt_first_grand_summary_row {
+#zwnwhozzdu .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1671,7 +1688,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_last_grand_summary_row_top {
+#zwnwhozzdu .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1681,11 +1698,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_striped {
+#zwnwhozzdu .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#rcpamuonuj .gt_table_body {
+#zwnwhozzdu .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1694,7 +1711,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_footnotes {
+#zwnwhozzdu .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1708,7 +1725,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_footnote {
+#zwnwhozzdu .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1717,7 +1734,7 @@ Note
   padding-right: 5px;
 }
 
-#rcpamuonuj .gt_sourcenotes {
+#zwnwhozzdu .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1731,7 +1748,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#rcpamuonuj .gt_sourcenote {
+#zwnwhozzdu .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1739,72 +1756,72 @@ Note
   padding-right: 5px;
 }
 
-#rcpamuonuj .gt_left {
+#zwnwhozzdu .gt_left {
   text-align: left;
 }
 
-#rcpamuonuj .gt_center {
+#zwnwhozzdu .gt_center {
   text-align: center;
 }
 
-#rcpamuonuj .gt_right {
+#zwnwhozzdu .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#rcpamuonuj .gt_font_normal {
+#zwnwhozzdu .gt_font_normal {
   font-weight: normal;
 }
 
-#rcpamuonuj .gt_font_bold {
+#zwnwhozzdu .gt_font_bold {
   font-weight: bold;
 }
 
-#rcpamuonuj .gt_font_italic {
+#zwnwhozzdu .gt_font_italic {
   font-style: italic;
 }
 
-#rcpamuonuj .gt_super {
+#zwnwhozzdu .gt_super {
   font-size: 65%;
 }
 
-#rcpamuonuj .gt_footnote_marks {
+#zwnwhozzdu .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#rcpamuonuj .gt_asterisk {
+#zwnwhozzdu .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#rcpamuonuj .gt_indent_1 {
+#zwnwhozzdu .gt_indent_1 {
   text-indent: 5px;
 }
 
-#rcpamuonuj .gt_indent_2 {
+#zwnwhozzdu .gt_indent_2 {
   text-indent: 10px;
 }
 
-#rcpamuonuj .gt_indent_3 {
+#zwnwhozzdu .gt_indent_3 {
   text-indent: 15px;
 }
 
-#rcpamuonuj .gt_indent_4 {
+#zwnwhozzdu .gt_indent_4 {
   text-indent: 20px;
 }
 
-#rcpamuonuj .gt_indent_5 {
+#zwnwhozzdu .gt_indent_5 {
   text-indent: 25px;
 }
 
-#rcpamuonuj .katex-display {
+#zwnwhozzdu .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#rcpamuonuj div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#zwnwhozzdu div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1867,23 +1884,23 @@ Note
 <span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>            <span class="at">locations =</span> <span class="fu">cells_column_labels</span>())</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="yfmnnzzwfl" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#yfmnnzzwfl table {
+<div id="abxpxbaain" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#abxpxbaain table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#yfmnnzzwfl thead, #yfmnnzzwfl tbody, #yfmnnzzwfl tfoot, #yfmnnzzwfl tr, #yfmnnzzwfl td, #yfmnnzzwfl th {
+#abxpxbaain thead, #abxpxbaain tbody, #abxpxbaain tfoot, #abxpxbaain tr, #abxpxbaain td, #abxpxbaain th {
   border-style: none;
 }
 
-#yfmnnzzwfl p {
+#abxpxbaain p {
   margin: 0;
   padding: 0;
 }
 
-#yfmnnzzwfl .gt_table {
+#abxpxbaain .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1909,12 +1926,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_caption {
+#abxpxbaain .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#yfmnnzzwfl .gt_title {
+#abxpxbaain .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1926,7 +1943,7 @@ Note
   border-bottom-width: 0;
 }
 
-#yfmnnzzwfl .gt_subtitle {
+#abxpxbaain .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1938,7 +1955,7 @@ Note
   border-top-width: 0;
 }
 
-#yfmnnzzwfl .gt_heading {
+#abxpxbaain .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1950,13 +1967,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_bottom_border {
+#abxpxbaain .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_col_headings {
+#abxpxbaain .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1971,7 +1988,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_col_heading {
+#abxpxbaain .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1991,7 +2008,7 @@ Note
   overflow-x: hidden;
 }
 
-#yfmnnzzwfl .gt_column_spanner_outer {
+#abxpxbaain .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2003,15 +2020,15 @@ Note
   padding-right: 4px;
 }
 
-#yfmnnzzwfl .gt_column_spanner_outer:first-child {
+#abxpxbaain .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#yfmnnzzwfl .gt_column_spanner_outer:last-child {
+#abxpxbaain .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#yfmnnzzwfl .gt_column_spanner {
+#abxpxbaain .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2023,11 +2040,11 @@ Note
   width: 100%;
 }
 
-#yfmnnzzwfl .gt_spanner_row {
+#abxpxbaain .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#yfmnnzzwfl .gt_group_heading {
+#abxpxbaain .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2053,7 +2070,7 @@ Note
   text-align: left;
 }
 
-#yfmnnzzwfl .gt_empty_group_heading {
+#abxpxbaain .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2068,15 +2085,15 @@ Note
   vertical-align: middle;
 }
 
-#yfmnnzzwfl .gt_from_md > :first-child {
+#abxpxbaain .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#yfmnnzzwfl .gt_from_md > :last-child {
+#abxpxbaain .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#yfmnnzzwfl .gt_row {
+#abxpxbaain .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2095,7 +2112,7 @@ Note
   overflow-x: hidden;
 }
 
-#yfmnnzzwfl .gt_stub {
+#abxpxbaain .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2108,7 +2125,7 @@ Note
   padding-right: 5px;
 }
 
-#yfmnnzzwfl .gt_stub_row_group {
+#abxpxbaain .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2122,15 +2139,15 @@ Note
   vertical-align: top;
 }
 
-#yfmnnzzwfl .gt_row_group_first td {
+#abxpxbaain .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#yfmnnzzwfl .gt_row_group_first th {
+#abxpxbaain .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#yfmnnzzwfl .gt_summary_row {
+#abxpxbaain .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2140,16 +2157,16 @@ Note
   padding-right: 5px;
 }
 
-#yfmnnzzwfl .gt_first_summary_row {
+#abxpxbaain .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_first_summary_row.thick {
+#abxpxbaain .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#yfmnnzzwfl .gt_last_summary_row {
+#abxpxbaain .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2159,7 +2176,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_grand_summary_row {
+#abxpxbaain .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2169,7 +2186,7 @@ Note
   padding-right: 5px;
 }
 
-#yfmnnzzwfl .gt_first_grand_summary_row {
+#abxpxbaain .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2179,7 +2196,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_last_grand_summary_row_top {
+#abxpxbaain .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2189,11 +2206,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_striped {
+#abxpxbaain .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#yfmnnzzwfl .gt_table_body {
+#abxpxbaain .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2202,7 +2219,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_footnotes {
+#abxpxbaain .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2216,7 +2233,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_footnote {
+#abxpxbaain .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2225,7 +2242,7 @@ Note
   padding-right: 5px;
 }
 
-#yfmnnzzwfl .gt_sourcenotes {
+#abxpxbaain .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2239,7 +2256,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#yfmnnzzwfl .gt_sourcenote {
+#abxpxbaain .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2247,72 +2264,72 @@ Note
   padding-right: 5px;
 }
 
-#yfmnnzzwfl .gt_left {
+#abxpxbaain .gt_left {
   text-align: left;
 }
 
-#yfmnnzzwfl .gt_center {
+#abxpxbaain .gt_center {
   text-align: center;
 }
 
-#yfmnnzzwfl .gt_right {
+#abxpxbaain .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#yfmnnzzwfl .gt_font_normal {
+#abxpxbaain .gt_font_normal {
   font-weight: normal;
 }
 
-#yfmnnzzwfl .gt_font_bold {
+#abxpxbaain .gt_font_bold {
   font-weight: bold;
 }
 
-#yfmnnzzwfl .gt_font_italic {
+#abxpxbaain .gt_font_italic {
   font-style: italic;
 }
 
-#yfmnnzzwfl .gt_super {
+#abxpxbaain .gt_super {
   font-size: 65%;
 }
 
-#yfmnnzzwfl .gt_footnote_marks {
+#abxpxbaain .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#yfmnnzzwfl .gt_asterisk {
+#abxpxbaain .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#yfmnnzzwfl .gt_indent_1 {
+#abxpxbaain .gt_indent_1 {
   text-indent: 5px;
 }
 
-#yfmnnzzwfl .gt_indent_2 {
+#abxpxbaain .gt_indent_2 {
   text-indent: 10px;
 }
 
-#yfmnnzzwfl .gt_indent_3 {
+#abxpxbaain .gt_indent_3 {
   text-indent: 15px;
 }
 
-#yfmnnzzwfl .gt_indent_4 {
+#abxpxbaain .gt_indent_4 {
   text-indent: 20px;
 }
 
-#yfmnnzzwfl .gt_indent_5 {
+#abxpxbaain .gt_indent_5 {
   text-indent: 25px;
 }
 
-#yfmnnzzwfl .katex-display {
+#abxpxbaain .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#yfmnnzzwfl div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#abxpxbaain div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2554,23 +2571,23 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>gt_ols_masc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="oiffbiwsbe" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#oiffbiwsbe table {
+<div id="pdwngldtrc" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#pdwngldtrc table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#oiffbiwsbe thead, #oiffbiwsbe tbody, #oiffbiwsbe tfoot, #oiffbiwsbe tr, #oiffbiwsbe td, #oiffbiwsbe th {
+#pdwngldtrc thead, #pdwngldtrc tbody, #pdwngldtrc tfoot, #pdwngldtrc tr, #pdwngldtrc td, #pdwngldtrc th {
   border-style: none;
 }
 
-#oiffbiwsbe p {
+#pdwngldtrc p {
   margin: 0;
   padding: 0;
 }
 
-#oiffbiwsbe .gt_table {
+#pdwngldtrc .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2596,12 +2613,12 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-left-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_caption {
+#pdwngldtrc .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#oiffbiwsbe .gt_title {
+#pdwngldtrc .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2613,7 +2630,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-bottom-width: 0;
 }
 
-#oiffbiwsbe .gt_subtitle {
+#pdwngldtrc .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2625,7 +2642,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-top-width: 0;
 }
 
-#oiffbiwsbe .gt_heading {
+#pdwngldtrc .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2637,13 +2654,13 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-right-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_bottom_border {
+#pdwngldtrc .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_col_headings {
+#pdwngldtrc .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2658,7 +2675,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-right-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_col_heading {
+#pdwngldtrc .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2678,7 +2695,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   overflow-x: hidden;
 }
 
-#oiffbiwsbe .gt_column_spanner_outer {
+#pdwngldtrc .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2690,15 +2707,15 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   padding-right: 4px;
 }
 
-#oiffbiwsbe .gt_column_spanner_outer:first-child {
+#pdwngldtrc .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#oiffbiwsbe .gt_column_spanner_outer:last-child {
+#pdwngldtrc .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#oiffbiwsbe .gt_column_spanner {
+#pdwngldtrc .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2710,11 +2727,11 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   width: 100%;
 }
 
-#oiffbiwsbe .gt_spanner_row {
+#pdwngldtrc .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#oiffbiwsbe .gt_group_heading {
+#pdwngldtrc .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2740,7 +2757,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   text-align: left;
 }
 
-#oiffbiwsbe .gt_empty_group_heading {
+#pdwngldtrc .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2755,15 +2772,15 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   vertical-align: middle;
 }
 
-#oiffbiwsbe .gt_from_md > :first-child {
+#pdwngldtrc .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#oiffbiwsbe .gt_from_md > :last-child {
+#pdwngldtrc .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#oiffbiwsbe .gt_row {
+#pdwngldtrc .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2782,7 +2799,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   overflow-x: hidden;
 }
 
-#oiffbiwsbe .gt_stub {
+#pdwngldtrc .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2795,7 +2812,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   padding-right: 5px;
 }
 
-#oiffbiwsbe .gt_stub_row_group {
+#pdwngldtrc .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2809,15 +2826,15 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   vertical-align: top;
 }
 
-#oiffbiwsbe .gt_row_group_first td {
+#pdwngldtrc .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#oiffbiwsbe .gt_row_group_first th {
+#pdwngldtrc .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#oiffbiwsbe .gt_summary_row {
+#pdwngldtrc .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2827,16 +2844,16 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   padding-right: 5px;
 }
 
-#oiffbiwsbe .gt_first_summary_row {
+#pdwngldtrc .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_first_summary_row.thick {
+#pdwngldtrc .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#oiffbiwsbe .gt_last_summary_row {
+#pdwngldtrc .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2846,7 +2863,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-bottom-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_grand_summary_row {
+#pdwngldtrc .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2856,7 +2873,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   padding-right: 5px;
 }
 
-#oiffbiwsbe .gt_first_grand_summary_row {
+#pdwngldtrc .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2866,7 +2883,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-top-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_last_grand_summary_row_top {
+#pdwngldtrc .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2876,11 +2893,11 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-bottom-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_striped {
+#pdwngldtrc .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#oiffbiwsbe .gt_table_body {
+#pdwngldtrc .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2889,7 +2906,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-bottom-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_footnotes {
+#pdwngldtrc .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2903,7 +2920,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-right-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_footnote {
+#pdwngldtrc .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2912,7 +2929,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   padding-right: 5px;
 }
 
-#oiffbiwsbe .gt_sourcenotes {
+#pdwngldtrc .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2926,7 +2943,7 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   border-right-color: #D3D3D3;
 }
 
-#oiffbiwsbe .gt_sourcenote {
+#pdwngldtrc .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2934,72 +2951,72 @@ Figure&nbsp;7: MASC overall ToM score by gender (left) and experimental role (ri
   padding-right: 5px;
 }
 
-#oiffbiwsbe .gt_left {
+#pdwngldtrc .gt_left {
   text-align: left;
 }
 
-#oiffbiwsbe .gt_center {
+#pdwngldtrc .gt_center {
   text-align: center;
 }
 
-#oiffbiwsbe .gt_right {
+#pdwngldtrc .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#oiffbiwsbe .gt_font_normal {
+#pdwngldtrc .gt_font_normal {
   font-weight: normal;
 }
 
-#oiffbiwsbe .gt_font_bold {
+#pdwngldtrc .gt_font_bold {
   font-weight: bold;
 }
 
-#oiffbiwsbe .gt_font_italic {
+#pdwngldtrc .gt_font_italic {
   font-style: italic;
 }
 
-#oiffbiwsbe .gt_super {
+#pdwngldtrc .gt_super {
   font-size: 65%;
 }
 
-#oiffbiwsbe .gt_footnote_marks {
+#pdwngldtrc .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#oiffbiwsbe .gt_asterisk {
+#pdwngldtrc .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#oiffbiwsbe .gt_indent_1 {
+#pdwngldtrc .gt_indent_1 {
   text-indent: 5px;
 }
 
-#oiffbiwsbe .gt_indent_2 {
+#pdwngldtrc .gt_indent_2 {
   text-indent: 10px;
 }
 
-#oiffbiwsbe .gt_indent_3 {
+#pdwngldtrc .gt_indent_3 {
   text-indent: 15px;
 }
 
-#oiffbiwsbe .gt_indent_4 {
+#pdwngldtrc .gt_indent_4 {
   text-indent: 20px;
 }
 
-#oiffbiwsbe .gt_indent_5 {
+#pdwngldtrc .gt_indent_5 {
   text-indent: 25px;
 }
 
-#oiffbiwsbe .katex-display {
+#pdwngldtrc .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#oiffbiwsbe div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#pdwngldtrc div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -3253,23 +3270,23 @@ Note
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>tab_resp_times</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="hbtmtwowrs" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#hbtmtwowrs table {
+<div id="jrfomqtgwc" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#jrfomqtgwc table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#hbtmtwowrs thead, #hbtmtwowrs tbody, #hbtmtwowrs tfoot, #hbtmtwowrs tr, #hbtmtwowrs td, #hbtmtwowrs th {
+#jrfomqtgwc thead, #jrfomqtgwc tbody, #jrfomqtgwc tfoot, #jrfomqtgwc tr, #jrfomqtgwc td, #jrfomqtgwc th {
   border-style: none;
 }
 
-#hbtmtwowrs p {
+#jrfomqtgwc p {
   margin: 0;
   padding: 0;
 }
 
-#hbtmtwowrs .gt_table {
+#jrfomqtgwc .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3295,12 +3312,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_caption {
+#jrfomqtgwc .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#hbtmtwowrs .gt_title {
+#jrfomqtgwc .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3312,7 +3329,7 @@ Note
   border-bottom-width: 0;
 }
 
-#hbtmtwowrs .gt_subtitle {
+#jrfomqtgwc .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3324,7 +3341,7 @@ Note
   border-top-width: 0;
 }
 
-#hbtmtwowrs .gt_heading {
+#jrfomqtgwc .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3336,13 +3353,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_bottom_border {
+#jrfomqtgwc .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_col_headings {
+#jrfomqtgwc .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3357,7 +3374,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_col_heading {
+#jrfomqtgwc .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3377,7 +3394,7 @@ Note
   overflow-x: hidden;
 }
 
-#hbtmtwowrs .gt_column_spanner_outer {
+#jrfomqtgwc .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3389,15 +3406,15 @@ Note
   padding-right: 4px;
 }
 
-#hbtmtwowrs .gt_column_spanner_outer:first-child {
+#jrfomqtgwc .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#hbtmtwowrs .gt_column_spanner_outer:last-child {
+#jrfomqtgwc .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#hbtmtwowrs .gt_column_spanner {
+#jrfomqtgwc .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3409,11 +3426,11 @@ Note
   width: 100%;
 }
 
-#hbtmtwowrs .gt_spanner_row {
+#jrfomqtgwc .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#hbtmtwowrs .gt_group_heading {
+#jrfomqtgwc .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3439,7 +3456,7 @@ Note
   text-align: left;
 }
 
-#hbtmtwowrs .gt_empty_group_heading {
+#jrfomqtgwc .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3454,15 +3471,15 @@ Note
   vertical-align: middle;
 }
 
-#hbtmtwowrs .gt_from_md > :first-child {
+#jrfomqtgwc .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#hbtmtwowrs .gt_from_md > :last-child {
+#jrfomqtgwc .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#hbtmtwowrs .gt_row {
+#jrfomqtgwc .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3481,7 +3498,7 @@ Note
   overflow-x: hidden;
 }
 
-#hbtmtwowrs .gt_stub {
+#jrfomqtgwc .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3494,7 +3511,7 @@ Note
   padding-right: 5px;
 }
 
-#hbtmtwowrs .gt_stub_row_group {
+#jrfomqtgwc .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3508,15 +3525,15 @@ Note
   vertical-align: top;
 }
 
-#hbtmtwowrs .gt_row_group_first td {
+#jrfomqtgwc .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#hbtmtwowrs .gt_row_group_first th {
+#jrfomqtgwc .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#hbtmtwowrs .gt_summary_row {
+#jrfomqtgwc .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3526,16 +3543,16 @@ Note
   padding-right: 5px;
 }
 
-#hbtmtwowrs .gt_first_summary_row {
+#jrfomqtgwc .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_first_summary_row.thick {
+#jrfomqtgwc .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#hbtmtwowrs .gt_last_summary_row {
+#jrfomqtgwc .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3545,7 +3562,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_grand_summary_row {
+#jrfomqtgwc .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3555,7 +3572,7 @@ Note
   padding-right: 5px;
 }
 
-#hbtmtwowrs .gt_first_grand_summary_row {
+#jrfomqtgwc .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3565,7 +3582,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_last_grand_summary_row_top {
+#jrfomqtgwc .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3575,11 +3592,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_striped {
+#jrfomqtgwc .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#hbtmtwowrs .gt_table_body {
+#jrfomqtgwc .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3588,7 +3605,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_footnotes {
+#jrfomqtgwc .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3602,7 +3619,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_footnote {
+#jrfomqtgwc .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3611,7 +3628,7 @@ Note
   padding-right: 5px;
 }
 
-#hbtmtwowrs .gt_sourcenotes {
+#jrfomqtgwc .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3625,7 +3642,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#hbtmtwowrs .gt_sourcenote {
+#jrfomqtgwc .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -3633,72 +3650,72 @@ Note
   padding-right: 5px;
 }
 
-#hbtmtwowrs .gt_left {
+#jrfomqtgwc .gt_left {
   text-align: left;
 }
 
-#hbtmtwowrs .gt_center {
+#jrfomqtgwc .gt_center {
   text-align: center;
 }
 
-#hbtmtwowrs .gt_right {
+#jrfomqtgwc .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#hbtmtwowrs .gt_font_normal {
+#jrfomqtgwc .gt_font_normal {
   font-weight: normal;
 }
 
-#hbtmtwowrs .gt_font_bold {
+#jrfomqtgwc .gt_font_bold {
   font-weight: bold;
 }
 
-#hbtmtwowrs .gt_font_italic {
+#jrfomqtgwc .gt_font_italic {
   font-style: italic;
 }
 
-#hbtmtwowrs .gt_super {
+#jrfomqtgwc .gt_super {
   font-size: 65%;
 }
 
-#hbtmtwowrs .gt_footnote_marks {
+#jrfomqtgwc .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#hbtmtwowrs .gt_asterisk {
+#jrfomqtgwc .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#hbtmtwowrs .gt_indent_1 {
+#jrfomqtgwc .gt_indent_1 {
   text-indent: 5px;
 }
 
-#hbtmtwowrs .gt_indent_2 {
+#jrfomqtgwc .gt_indent_2 {
   text-indent: 10px;
 }
 
-#hbtmtwowrs .gt_indent_3 {
+#jrfomqtgwc .gt_indent_3 {
   text-indent: 15px;
 }
 
-#hbtmtwowrs .gt_indent_4 {
+#jrfomqtgwc .gt_indent_4 {
   text-indent: 20px;
 }
 
-#hbtmtwowrs .gt_indent_5 {
+#jrfomqtgwc .gt_indent_5 {
   text-indent: 25px;
 }
 
-#hbtmtwowrs .katex-display {
+#jrfomqtgwc .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#hbtmtwowrs div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#jrfomqtgwc div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
