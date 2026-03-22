@@ -3,7 +3,7 @@
 This repository contains **only the rendered HTML output** of the GTEMO analysis site.
 Source code, data, and R scripts are stored in the private repository `gtemo_research`.
 
-The site is published via GitHub Pages: https://ericgueric.github.io/gtemo_site
+The site is published via GitHub Pages: [https://ericgueric.github.io/gtemo_site](https://gtemo-lab.github.io/gtemo-site/)
 
 ---
 
